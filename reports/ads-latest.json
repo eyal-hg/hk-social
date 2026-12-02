@@ -1,5 +1,5 @@
 {
- "generated": "02.12.2026 19:48",
+ "generated": "02.12.2026 23:59",
  "account": {
   "name": "HK",
   "currency": "ILS",
@@ -387,14 +387,14 @@
     "landing_page_views": 1.0
    },
    "lifetime": {
-    "spend": 24546.04,
-    "impressions": 166980,
-    "reach": 34823,
-    "clicks": 3398,
-    "ctr": 2.034974,
-    "cpc": 7.223673,
+    "spend": 24593.28,
+    "impressions": 167310,
+    "reach": 34860,
+    "clicks": 3402,
+    "ctr": 2.033351,
+    "cpc": 7.229065,
     "leads": 256.0,
-    "cost_per_lead": 95.882969,
+    "cost_per_lead": 96.0675,
     "landing_page_views": 4.0
    },
    "ads_last7": [
@@ -691,27 +691,27 @@
     {
      "adset": "סדרת מודעות לידים חדשה",
      "name": "סוכנות 010 · שלומי, אפשר להעביר מחר · 43s",
-     "spend": 1776.55,
-     "impressions": 9733,
-     "reach": 4396,
-     "clicks": 201,
-     "ctr": 2.065139,
-     "cpc": 8.838557,
+     "spend": 1823.26,
+     "impressions": 10058,
+     "reach": 4563,
+     "clicks": 205,
+     "ctr": 2.038179,
+     "cpc": 8.893951,
      "leads": 12.0,
-     "cost_per_lead": 148.045833,
+     "cost_per_lead": 151.938333,
      "landing_page_views": 0.0
     },
     {
      "adset": "סדרת מודעות לידים חדשה",
      "name": "KAI צ'אט 03 · משכורות ב-03:07 · 17s",
-     "spend": 371.98,
-     "impressions": 3004,
+     "spend": 372.51,
+     "impressions": 3009,
      "reach": 1351,
      "clicks": 26,
-     "ctr": 0.865513,
-     "cpc": 14.306923,
+     "ctr": 0.864074,
+     "cpc": 14.327308,
      "leads": 1.0,
-     "cost_per_lead": 371.98,
+     "cost_per_lead": 372.51,
      "landing_page_views": 0.0
     }
    ]
@@ -1677,14 +1677,14 @@
     "landing_page_views": 2.0
    },
    "lifetime": {
-    "spend": 28017.44,
-    "impressions": 260118,
+    "spend": 28060.8,
+    "impressions": 260311,
     "reach": 51170,
-    "clicks": 5103,
-    "ctr": 1.961802,
-    "cpc": 5.490386,
-    "leads": 473.0,
-    "cost_per_lead": 59.233488,
+    "clicks": 5109,
+    "ctr": 1.962652,
+    "cpc": 5.492425,
+    "leads": 474.0,
+    "cost_per_lead": 59.2,
     "landing_page_views": 3.0
    },
    "ads_last7": [
@@ -2149,14 +2149,14 @@
     {
      "adset": "‏‏‏קהל פתוח || 25+ || מיקומים אוטומטים || סרטונים 1-10",
      "name": "וידיאו 1 || 3 טקסטים",
-     "spend": 20410.43,
-     "impressions": 171836,
-     "reach": 44266,
-     "clicks": 2658,
-     "ctr": 1.546824,
-     "cpc": 7.678868,
-     "leads": 349.0,
-     "cost_per_lead": 58.482607,
+     "spend": 20453.79,
+     "impressions": 172029,
+     "reach": 44265,
+     "clicks": 2664,
+     "ctr": 1.548576,
+     "cpc": 7.677849,
+     "leads": 350.0,
+     "cost_per_lead": 58.4394,
      "landing_page_views": 3.0
     },
     {
@@ -3826,43 +3826,29 @@
  },
  "today": {
   "120216039932250740": {
-   "spend": 77.62,
-   "impressions": 352,
-   "reach": 319,
-   "clicks": 6,
-   "ctr": 1.704545,
-   "cpc": 12.936667,
-   "leads": 1.0,
-   "cost_per_lead": 77.62,
+   "spend": 120.98,
+   "impressions": 545,
+   "reach": 492,
+   "clicks": 12,
+   "ctr": 2.201835,
+   "cpc": 10.081667,
+   "leads": 2.0,
+   "cost_per_lead": 60.49,
    "landing_page_views": 0.0
   },
   "120245939439290740": {
-   "spend": 130.5,
-   "impressions": 643,
-   "reach": 546,
-   "clicks": 13,
-   "ctr": 2.021773,
-   "cpc": 10.038462,
+   "spend": 177.74,
+   "impressions": 973,
+   "reach": 817,
+   "clicks": 17,
+   "ctr": 1.747174,
+   "cpc": 10.455294,
    "leads": 2.0,
-   "cost_per_lead": 65.25,
+   "cost_per_lead": 88.87,
    "landing_page_views": 0.0
   }
  },
  "lead_times": [
-  {
-   "date": "2026-11-29",
-   "hour": "01:00",
-   "campaign": "קמפיין לידים אייל",
-   "ad": "סוכנות 010 · שלומי, אפשר להעביר מחר · 43s",
-   "leads": 2
-  },
-  {
-   "date": "2026-11-29",
-   "hour": "20:00",
-   "campaign": "‏טופס לידים || ניהול תזרים ||",
-   "ad": "וידיאו 1 || 3 טקסטים",
-   "leads": 2
-  },
   {
    "date": "2026-11-30",
    "hour": "21:00",
@@ -3883,6 +3869,34 @@
    "campaign": "קמפיין לידים אייל",
    "ad": "סוכנות 010 · שלומי, אפשר להעביר מחר · 43s",
    "leads": 2
+  },
+  {
+   "date": "2026-12-02",
+   "hour": "07:00",
+   "campaign": "קמפיין לידים אייל",
+   "ad": "סוכנות 010 · שלומי, אפשר להעביר מחר · 43s",
+   "leads": 2
+  },
+  {
+   "date": "2026-12-02",
+   "hour": "16:00",
+   "campaign": "קמפיין לידים אייל",
+   "ad": "סוכנות 010 · שלומי, אפשר להעביר מחר · 43s",
+   "leads": 2
+  },
+  {
+   "date": "2026-12-02",
+   "hour": "18:00",
+   "campaign": "‏טופס לידים || ניהול תזרים ||",
+   "ad": "וידיאו 1 || 3 טקסטים",
+   "leads": 2
+  },
+  {
+   "date": "2026-12-02",
+   "hour": "20:00",
+   "campaign": "‏טופס לידים || ניהול תזרים ||",
+   "ad": "וידיאו 1 || 3 טקסטים",
+   "leads": 2
   }
  ],
  "pixels": [
@@ -3897,12 +3911,12 @@
    "name": "HK Pixel",
    "last_fired_time": "2026-12-02T01:14:09+0200",
    "events_3d": {
-    "PageView": 18
+    "PageView": 19
    }
   }
  ],
  "yesterday": {
-  "date": "01.12.2026",
+  "date": "02.12.2026",
   "campaigns": {
    "120216039932250740": {
     "spend": 97.12,
