@@ -1,10 +1,10 @@
 {
- "generated": "09.12.2026 13:56",
+ "generated": "09.12.2026 17:26",
  "account": {
   "name": "HK",
   "currency": "ILS",
   "account_status": 1,
-  "amount_spent": "9773543",
+  "amount_spent": "9773546",
   "id": "act_1886192278456348"
  },
  "campaigns": [
@@ -365,36 +365,36 @@
     }
    ],
    "last7": {
-    "spend": 1169.43,
-    "impressions": 6558,
+    "spend": 1169.46,
+    "impressions": 6559,
     "reach": 4027,
     "clicks": 135,
-    "ctr": 2.058554,
-    "cpc": 8.662444,
+    "ctr": 2.058241,
+    "cpc": 8.662667,
     "leads": 9.0,
-    "cost_per_lead": 129.936667,
+    "cost_per_lead": 129.94,
     "landing_page_views": 0.0
    },
    "last30": {
-    "spend": 4579.16,
-    "impressions": 27117,
+    "spend": 4579.19,
+    "impressions": 27118,
     "reach": 9881,
     "clicks": 500,
-    "ctr": 1.843862,
-    "cpc": 9.15832,
+    "ctr": 1.843794,
+    "cpc": 9.15838,
     "leads": 30.0,
-    "cost_per_lead": 152.638667,
+    "cost_per_lead": 152.639667,
     "landing_page_views": 0.0
    },
    "lifetime": {
-    "spend": 25679.07,
-    "impressions": 173326,
+    "spend": 25697.1,
+    "impressions": 173431,
     "reach": 35502,
-    "clicks": 3530,
-    "ctr": 2.036625,
-    "cpc": 7.274524,
+    "clicks": 3533,
+    "ctr": 2.037121,
+    "cpc": 7.27345,
     "leads": 264.0,
-    "cost_per_lead": 97.269205,
+    "cost_per_lead": 97.3375,
     "landing_page_views": 4.0
    },
    "ads_last7": [
@@ -402,14 +402,14 @@
      "id": "120252744703750740",
      "adset": "סדרת מודעות לידים חדשה",
      "name": "סוכנות 010 · שלומי, אפשר להעביר מחר · 43s",
-     "spend": 1121.11,
-     "impressions": 6076,
+     "spend": 1121.14,
+     "impressions": 6077,
      "reach": 3911,
      "clicks": 130,
-     "ctr": 2.139566,
-     "cpc": 8.623923,
+     "ctr": 2.139213,
+     "cpc": 8.624154,
      "leads": 9.0,
-     "cost_per_lead": 124.567778,
+     "cost_per_lead": 124.571111,
      "landing_page_views": 0.0
     },
     {
@@ -691,27 +691,27 @@
     {
      "adset": "סדרת מודעות לידים חדשה",
      "name": "סוכנות 010 · שלומי, אפשר להעביר מחר · 43s",
-     "spend": 2861.3,
-     "impressions": 15592,
-     "reach": 6423,
-     "clicks": 326,
-     "ctr": 2.090816,
-     "cpc": 8.776994,
+     "spend": 2877.15,
+     "impressions": 15671,
+     "reach": 6464,
+     "clicks": 329,
+     "ctr": 2.099419,
+     "cpc": 8.745137,
      "leads": 19.0,
-     "cost_per_lead": 150.594737,
+     "cost_per_lead": 151.428947,
      "landing_page_views": 0.0
     },
     {
      "adset": "סדרת מודעות לידים חדשה",
      "name": "KAI צ'אט 03 · משכורות ב-03:07 · 17s",
-     "spend": 420.26,
-     "impressions": 3491,
-     "reach": 1479,
+     "spend": 422.44,
+     "impressions": 3517,
+     "reach": 1490,
      "clicks": 33,
-     "ctr": 0.945288,
-     "cpc": 12.735152,
+     "ctr": 0.9383,
+     "cpc": 12.801212,
      "leads": 2.0,
-     "cost_per_lead": 210.13,
+     "cost_per_lead": 211.22,
      "landing_page_views": 0.0
     }
    ]
@@ -1677,14 +1677,14 @@
     "landing_page_views": 2.0
    },
    "lifetime": {
-    "spend": 28696.55,
-    "impressions": 263270,
-    "reach": 51540,
-    "clicks": 5161,
-    "ctr": 1.960345,
-    "cpc": 5.560269,
-    "leads": 483.0,
-    "cost_per_lead": 59.413147,
+    "spend": 28704.81,
+    "impressions": 263347,
+    "reach": 51567,
+    "clicks": 5163,
+    "ctr": 1.960531,
+    "cpc": 5.559715,
+    "leads": 484.0,
+    "cost_per_lead": 59.307459,
     "landing_page_views": 3.0
    },
    "ads_last7": [
@@ -2149,14 +2149,14 @@
     {
      "adset": "‏‏‏קהל פתוח || 25+ || מיקומים אוטומטים || סרטונים 1-10",
      "name": "וידיאו 1 || 3 טקסטים",
-     "spend": 21089.54,
-     "impressions": 174988,
-     "reach": 44894,
-     "clicks": 2716,
-     "ctr": 1.552106,
-     "cpc": 7.764926,
-     "leads": 359.0,
-     "cost_per_lead": 58.745237,
+     "spend": 21097.8,
+     "impressions": 175065,
+     "reach": 44915,
+     "clicks": 2718,
+     "ctr": 1.552566,
+     "cpc": 7.762252,
+     "leads": 360.0,
+     "cost_per_lead": 58.605,
      "landing_page_views": 3.0
     },
     {
@@ -3826,25 +3826,25 @@
  },
  "today": {
   "120216039932250740": {
-   "spend": 58.14,
-   "impressions": 210,
-   "reach": 197,
-   "clicks": 6,
-   "ctr": 2.857143,
-   "cpc": 9.69,
-   "leads": 2.0,
-   "cost_per_lead": 29.07,
+   "spend": 66.4,
+   "impressions": 287,
+   "reach": 261,
+   "clicks": 8,
+   "ctr": 2.787456,
+   "cpc": 8.3,
+   "leads": 3.0,
+   "cost_per_lead": 22.133333,
    "landing_page_views": 0.0
   },
   "120245939439290740": {
-   "spend": 94.1,
-   "impressions": 431,
-   "reach": 392,
-   "clicks": 10,
-   "ctr": 2.320186,
-   "cpc": 9.41,
+   "spend": 112.1,
+   "impressions": 535,
+   "reach": 464,
+   "clicks": 13,
+   "ctr": 2.429907,
+   "cpc": 8.623077,
    "leads": 1.0,
-   "cost_per_lead": 94.1,
+   "cost_per_lead": 112.1,
    "landing_page_views": 0.0
   }
  },
@@ -3918,7 +3918,7 @@
    "name": "HK Pixel",
    "last_fired_time": "2026-12-09T01:35:51+0200",
    "events_3d": {
-    "PageView": 31
+    "PageView": 24
    }
   }
  ],
@@ -3937,26 +3937,26 @@
     "landing_page_views": 0.0
    },
    "120245939439290740": {
-    "spend": 177.56,
-    "impressions": 1200,
+    "spend": 177.59,
+    "impressions": 1201,
     "reach": 1023,
     "clicks": 22,
-    "ctr": 1.833333,
-    "cpc": 8.070909,
+    "ctr": 1.831807,
+    "cpc": 8.072273,
     "leads": 1.0,
-    "cost_per_lead": 177.56,
+    "cost_per_lead": 177.59,
     "landing_page_views": 0.0
    }
   },
   "total": {
-   "spend": 293.52,
-   "impressions": 1794,
+   "spend": 293.55,
+   "impressions": 1795,
    "reach": 1552,
    "clicks": 29,
-   "ctr": 1.6164994425863992,
-   "cpc": 10.121379310344826,
+   "ctr": 1.615598885793872,
+   "cpc": 10.12241379310345,
    "leads": 2.0,
-   "cost_per_lead": 146.76,
+   "cost_per_lead": 146.775,
    "landing_page_views": 0.0
   }
  }
