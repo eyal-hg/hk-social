@@ -1,5 +1,5 @@
 {
- "generated": "10.12.2026 12:45",
+ "generated": "10.12.2026 16:49",
  "account": {
   "name": "HK",
   "currency": "ILS",
@@ -387,14 +387,14 @@
     "landing_page_views": 0.0
    },
    "lifetime": {
-    "spend": 25817.81,
-    "impressions": 174194,
-    "reach": 35541,
-    "clicks": 3546,
-    "ctr": 2.035661,
-    "cpc": 7.280826,
+    "spend": 25833.24,
+    "impressions": 174320,
+    "reach": 35542,
+    "clicks": 3549,
+    "ctr": 2.035911,
+    "cpc": 7.279019,
     "leads": 264.0,
-    "cost_per_lead": 97.794735,
+    "cost_per_lead": 97.853182,
     "landing_page_views": 4.0
    },
    "ads_last7": [
@@ -691,27 +691,27 @@
     {
      "adset": "סדרת מודעות לידים חדשה",
      "name": "סוכנות 010 · שלומי, אפשר להעביר מחר · 43s",
-     "spend": 2985.89,
-     "impressions": 16294,
-     "reach": 6602,
-     "clicks": 341,
-     "ctr": 2.092795,
-     "cpc": 8.756276,
+     "spend": 2998.61,
+     "impressions": 16375,
+     "reach": 6616,
+     "clicks": 344,
+     "ctr": 2.100763,
+     "cpc": 8.71689,
      "leads": 19.0,
-     "cost_per_lead": 157.152105,
+     "cost_per_lead": 157.821579,
      "landing_page_views": 0.0
     },
     {
      "adset": "סדרת מודעות לידים חדשה",
      "name": "KAI צ'אט 03 · משכורות ב-03:07 · 17s",
-     "spend": 434.41,
-     "impressions": 3657,
-     "reach": 1550,
+     "spend": 437.12,
+     "impressions": 3702,
+     "reach": 1554,
      "clicks": 34,
-     "ctr": 0.929724,
-     "cpc": 12.776765,
+     "ctr": 0.918422,
+     "cpc": 12.856471,
      "leads": 2.0,
-     "cost_per_lead": 217.205,
+     "cost_per_lead": 218.56,
      "landing_page_views": 0.0
     }
    ]
@@ -1677,14 +1677,14 @@
     "landing_page_views": 2.0
    },
    "lifetime": {
-    "spend": 28800.71,
-    "impressions": 263833,
+    "spend": 28811.71,
+    "impressions": 263889,
     "reach": 51566,
     "clicks": 5169,
-    "ctr": 1.959194,
-    "cpc": 5.571815,
+    "ctr": 1.958778,
+    "cpc": 5.573943,
     "leads": 485.0,
-    "cost_per_lead": 59.382907,
+    "cost_per_lead": 59.405588,
     "landing_page_views": 3.0
    },
    "ads_last7": [
@@ -2149,14 +2149,14 @@
     {
      "adset": "‏‏‏קהל פתוח || 25+ || מיקומים אוטומטים || סרטונים 1-10",
      "name": "וידיאו 1 || 3 טקסטים",
-     "spend": 21193.7,
-     "impressions": 175551,
+     "spend": 21204.7,
+     "impressions": 175607,
      "reach": 44914,
      "clicks": 2724,
-     "ctr": 1.551686,
-     "cpc": 7.78036,
+     "ctr": 1.551191,
+     "cpc": 7.784398,
      "leads": 361.0,
-     "cost_per_lead": 58.70831,
+     "cost_per_lead": 58.738781,
      "landing_page_views": 3.0
     },
     {
@@ -3826,23 +3826,23 @@
  },
  "today": {
   "120216039932250740": {
-   "spend": 37.88,
-   "impressions": 140,
-   "reach": 130,
+   "spend": 48.88,
+   "impressions": 196,
+   "reach": 180,
    "clicks": 5,
-   "ctr": 3.571429,
-   "cpc": 7.576,
+   "ctr": 2.55102,
+   "cpc": 9.776,
    "leads": 1.0,
-   "cost_per_lead": 37.88,
+   "cost_per_lead": 48.88,
    "landing_page_views": 0.0
   },
   "120245939439290740": {
-   "spend": 50.43,
-   "impressions": 261,
-   "reach": 230,
-   "clicks": 7,
-   "ctr": 2.681992,
-   "cpc": 7.204286,
+   "spend": 65.86,
+   "impressions": 387,
+   "reach": 330,
+   "clicks": 10,
+   "ctr": 2.583979,
+   "cpc": 6.586,
    "leads": 0.0,
    "cost_per_lead": null,
    "landing_page_views": 0.0
@@ -3939,7 +3939,7 @@
    "name": "HK Pixel",
    "last_fired_time": "2026-12-09T20:35:11+0200",
    "events_3d": {
-    "PageView": 19
+    "PageView": 22
    }
   }
  ],
