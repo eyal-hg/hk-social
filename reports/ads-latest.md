@@ -1,6 +1,6 @@
-# דוח מודעות · HK · 09.12.2026 19:46
+# דוח מודעות · HK · 10.12.2026 12:45
 
-מצב חשבון: 1 · מטבע: ILS · הוצאה מצטברת: 97,735 ₪
+מצב חשבון: 1 · מטבע: ILS · הוצאה מצטברת: 98,042 ₪
 
 ## HK Studio · יועצים · טופס לידים  (ACTIVE, OUTCOME_LEADS)
 תקציב: יומי — · כולל — · התחלה 2026-10-03 · עדכון אחרון 2026-10-27
@@ -55,20 +55,20 @@
 
 | טווח | הוצאה | חשיפות | קליקים | CTR | לידים | עלות לליד |
 |---|---|---|---|---|---|---|
-| 7 ימים | 1,169 ₪ | 6,559 | 135 | 2.06% | 9 | 130 ₪ |
-| 30 ימים | 4,579 ₪ | 27,118 | 500 | 1.84% | 30 | 153 ₪ |
-| כל הזמן | 25,709 ₪ | 173,524 | 3,535 | 2.04% | 264 | 97 ₪ |
+| 7 ימים | 1,170 ₪ | 6,613 | 136 | 2.06% | 8 | 146 ₪ |
+| 30 ימים | 4,629 ₪ | 27,365 | 502 | 1.83% | 27 | 171 ₪ |
+| כל הזמן | 25,818 ₪ | 174,194 | 3,546 | 2.04% | 264 | 98 ₪ |
 
 מודעות (כל הזמן, 5 הגדולות):
 - סדרת מודעות לידים חדשה › סרטון מיקונוס 11.5: 5,129 ₪, 620 קליקים, CTR 1.84%, 53 לידים, עלות לליד 97 ₪
 - ‏סדרת מודעות לידים חדשה‏ - בעלי עסקים › סרטון יום שישי: 4,396 ₪, 814 קליקים, CTR 2.24%, 67 לידים, עלות לליד 66 ₪
 - סדרת מודעות לידים חדשה › סרטון יום שישי: 4,041 ₪, 732 קליקים, CTR 2.65%, 58 לידים, עלות לליד 70 ₪
 - סדרת מודעות לידים חדשה › מודעת לידים אייל: 3,992 ₪, 320 קליקים, CTR 1.43%, 31 לידים, עלות לליד 129 ₪
-- סדרת מודעות לידים חדשה › סוכנות 010 · שלומי, אפשר להעביר מחר · 43s: 2,888 ₪, 331 קליקים, CTR 2.10%, 19 לידים, עלות לליד 152 ₪
+- סדרת מודעות לידים חדשה › סוכנות 010 · שלומי, אפשר להעביר מחר · 43s: 2,986 ₪, 341 קליקים, CTR 2.09%, 19 לידים, עלות לליד 157 ₪
 
 מודעות (7 ימים):
-- סדרת מודעות לידים חדשה › סוכנות 010 · שלומי, אפשר להעביר מחר · 43s: 1,121 ₪, 130 קליקים, 9 לידים, עלות לליד 125 ₪
-- סדרת מודעות לידים חדשה › KAI צ'אט 03 · משכורות ב-03:07 · 17s: 48 ₪, 5 קליקים, 0 לידים, עלות לליד —
+- סדרת מודעות לידים חדשה › סוכנות 010 · שלומי, אפשר להעביר מחר · 43s: 1,113 ₪, 128 קליקים, 7 לידים, עלות לליד 159 ₪
+- סדרת מודעות לידים חדשה › KAI צ'אט 03 · משכורות ב-03:07 · 17s: 57 ₪, 8 קליקים, 1 לידים, עלות לליד 57 ₪
 
 ## קמפיין VSL - תנועה, מיקסום צפיות בדף נחיתה  (PAUSED, OUTCOME_TRAFFIC)
 תקציב: יומי — · כולל — · התחלה 2026-04-14 · עדכון אחרון 2026-04-23
@@ -140,7 +140,7 @@
 | טווח | הוצאה | חשיפות | קליקים | CTR | לידים | עלות לליד |
 |---|---|---|---|---|---|---|
 | 7 ימים | — | 0 | 0 | 0.00% | 0 | — |
-| 30 ימים | 1,060 ₪ | 4,265 | 112 | 2.63% | 8 | 133 ₪ |
+| 30 ימים | 954 ₪ | 3,736 | 102 | 2.73% | 7 | 136 ₪ |
 | כל הזמן | 24,731 ₪ | 176,485 | 3,706 | 2.10% | 391 | 63 ₪ |
 
 מודעות (כל הזמן, 5 הגדולות):
@@ -199,19 +199,19 @@
 
 | טווח | הוצאה | חשיפות | קליקים | CTR | לידים | עלות לליד |
 |---|---|---|---|---|---|---|
-| 7 ימים | 699 ₪ | 3,294 | 58 | 1.76% | 9 | 78 ₪ |
-| 30 ימים | 2,645 ₪ | 13,785 | 271 | 1.97% | 32 | 83 ₪ |
-| כל הזמן | 28,720 ₪ | 263,458 | 5,163 | 1.96% | 484 | 59 ₪ |
+| 7 ימים | 701 ₪ | 3,373 | 55 | 1.63% | 10 | 70 ₪ |
+| 30 ימים | 2,770 ₪ | 14,418 | 280 | 1.94% | 35 | 79 ₪ |
+| כל הזמן | 28,801 ₪ | 263,833 | 5,169 | 1.96% | 485 | 59 ₪ |
 
 מודעות (כל הזמן, 5 הגדולות):
-- ‏‏‏קהל פתוח || 25+ || מיקומים אוטומטים || סרטונים 1-10 › וידיאו 1 || 3 טקסטים: 21,113 ₪, 2718 קליקים, CTR 1.55%, 360 לידים, עלות לליד 59 ₪
+- ‏‏‏קהל פתוח || 25+ || מיקומים אוטומטים || סרטונים 1-10 › וידיאו 1 || 3 טקסטים: 21,194 ₪, 2724 קליקים, CTR 1.55%, 361 לידים, עלות לליד 59 ₪
 - ‏‏קהל תחומי עניין || 25+ || מיקומים ידניים || סרטונים 1-10‏‏ › וידיאו 1 || 3 טקסטים: 1,959 ₪, 398 קליקים, CTR 1.67%, 36 לידים, עלות לליד 54 ₪
 - ‏‏‏קהל פתוח || 25+ || מיקומים אוטומטים || סרטונים 1-10 › ‏‏וידיאו 4 || 3 טקסטים‏: 1,123 ₪, 408 קליקים, CTR 3.41%, 11 לידים, עלות לליד 102 ₪
 - ‏‏קהל תחומי עניין || 25+ || מיקומים ידניים || סרטונים 1-10‏‏ › ‏‏וידיאו 4 || 3 טקסטים‏: 1,034 ₪, 493 קליקים, CTR 3.54%, 11 לידים, עלות לליד 94 ₪
 - ‏רימרקטינג רשימה מותאמת || 21+ || כל המיקומים || סרטונים 1-10‏ › ‏‏‏וידיאו 4 || 3 טקסטים‏‏ - עותק: 725 ₪, 289 קליקים, CTR 4.56%, 11 לידים, עלות לליד 66 ₪
 
 מודעות (7 ימים):
-- ‏‏‏קהל פתוח || 25+ || מיקומים אוטומטים || סרטונים 1-10 › וידיאו 1 || 3 טקסטים: 699 ₪, 58 קליקים, 9 לידים, עלות לליד 78 ₪
+- ‏‏‏קהל פתוח || 25+ || מיקומים אוטומטים || סרטונים 1-10 › וידיאו 1 || 3 טקסטים: 701 ₪, 55 קליקים, 10 לידים, עלות לליד 70 ₪
 
 ## טופס לידים || ניהול תזרים || קהל חדש || טסט  (PAUSED, OUTCOME_LEADS)
 תקציב: יומי — · כולל — · התחלה 2025-01-13 · עדכון אחרון 2025-02-05
@@ -392,16 +392,16 @@
   - מודעה ‏‏וידיאו 5 || 3 טקסטים‏‏ - עותק (120216040036430740): ACTIVE/ADSET_PAUSED
   - מודעה ‏‏וידיאו 9 || 3 טקסטים‏ (120216039932290740): ACTIVE/ADSET_PAUSED
 
-## היום עד עכשיו (09.12.2026 19:46)
+## היום עד עכשיו (10.12.2026 12:45)
 
 - HK Studio · יועצים · טופס לידים: —, 0 חשיפות, 0 קליקים, 0 צפיות בדף, 0 לידים (—/ליד)
 - HK Studio · יועצים · כניסות לדף: —, 0 חשיפות, 0 קליקים, 0 צפיות בדף, 0 לידים (—/ליד)
-- קמפיין לידים אייל: 124 ₪, 628 חשיפות, 15 קליקים, 0 צפיות בדף, 1 לידים (124 ₪/ליד)
-  - סוכנות 010 · שלומי, אפשר להעביר מחר · 43s: 116 ₪, 13 קליקים, 0 לידים
-  - KAI צ'אט 03 · משכורות ב-03:07 · 17s: 8 ₪, 2 קליקים, 1 לידים
+- קמפיין לידים אייל: 50 ₪, 261 חשיפות, 7 קליקים, 0 צפיות בדף, 0 לידים (—/ליד)
+  - סוכנות 010 · שלומי, אפשר להעביר מחר · 43s: 45 ₪, 7 קליקים, 0 לידים
+  - KAI צ'אט 03 · משכורות ב-03:07 · 17s: 5 ₪, 0 קליקים, 0 לידים
 - ‏קמפיין כספים AI טופס לידים || HK Money‏: —, 0 חשיפות, 0 קליקים, 0 צפיות בדף, 0 לידים (—/ליד)
-- ‏טופס לידים || ניהול תזרים ||: 82 ₪, 398 חשיפות, 8 קליקים, 0 צפיות בדף, 3 לידים (27 ₪/ליד)
-  - וידיאו 1 || 3 טקסטים: 82 ₪, 8 קליקים, 3 לידים
+- ‏טופס לידים || ניהול תזרים ||: 38 ₪, 140 חשיפות, 5 קליקים, 0 צפיות בדף, 1 לידים (38 ₪/ליד)
+  - וידיאו 1 || 3 טקסטים: 38 ₪, 5 קליקים, 1 לידים
 
 ## אבחון אי-הצגה
 
@@ -410,50 +410,49 @@
   - קבוצה HK Studio · יועצים · טופס לידים · קבוצה 3 · יועצים עסקיים ופיננסיים: {"effective_status": "PAUSED", "configured_status": "PAUSED", "learning_stage_info": {"attribution_windows": ["1d_click"], "last_sig_edit_ts": 1793094644}, "start_time": "2026-10-18T20:28:34+0300", "daily_budget": "7500", "bid_strategy": "LOWEST_COST_WITHOUT_CAP", "optimization_goal": "LEAD_GENERATION", "billing_event": "IMPRESSIONS", "targeting": {"age_max": 65, "age_min": 28, "flexible_spec": [{"interests": [{"id": "6003274244908", "name": "ייעוץ אסטרטגי"}, {"id": "6003282114841", "name": "Certified Financial Planner"}, {"id": "6006252868071", "name": "Consulting firm"}, {"id": "6899293316073", "name": "ייעוץ (עסקים ופיננסים)"}], "work_positions": [{"id": "108173379210853", "name": "Financial adviser"}, {"id": "112303612129140", "name": "Business consultant"}, {"id": "113837198626859", "name": "Independent Financial Adviser"}, {"id": "599903136775985", "name": "Business Process Consultant"}, {"id": "775020095880331", "name": "Business Management Consultant"}]}], "geo_locations": {"countries": ["IL"], "location_types": ["home"]}, "targeting_automation": {"advantage_audience": 0}}}
   - קבוצה HK Studio · יועצים · טופס לידים · קבוצה 2 · דף HK Money: {"effective_status": "PAUSED", "configured_status": "PAUSED", "learning_stage_info": {"attribution_windows": ["1d_click"], "last_sig_edit_ts": 1791026754}, "start_time": "2026-10-03T14:25:34+0300", "daily_budget": "5000", "bid_strategy": "LOWEST_COST_WITHOUT_CAP", "optimization_goal": "LEAD_GENERATION", "billing_event": "IMPRESSIONS", "targeting": {"age_max": 65, "age_min": 28, "flexible_spec": [{"interests": [{"id": "6002984410123", "name": "רואה חשבון"}, {"id": "6003274244908", "name": "ייעוץ אסטרטגי"}, {"id": "6003649965713", "name": "הנהלת חשבונות"}, {"id": "6006252868071", "name": "Consulting firm"}]}, {"interests": [{"id": "6002884511422", "name": "עסק קטן (עסקים ופיננסים)"}, {"id": "6003184559502", "name": "Professional services"}, {"id": "6003280183843", "name": "פיתוח עסקי (פעילויות עסקיות)"}]}], "geo_locations": {"countries": ["IL"], "location_types": ["home"]}, "targeting_automation": {"advantage_audience": 0}}}
   - קבוצה HK Studio · יועצים · טופס לידים · קבוצה 1: {"effective_status": "PAUSED", "configured_status": "PAUSED", "learning_stage_info": {"attribution_windows": ["1d_click"], "last_sig_edit_ts": 1791025924}, "start_time": "2026-10-03T14:11:44+0300", "daily_budget": "5000", "bid_strategy": "LOWEST_COST_WITHOUT_CAP", "optimization_goal": "LEAD_GENERATION", "billing_event": "IMPRESSIONS", "targeting": {"age_max": 65, "age_min": 28, "flexible_spec": [{"interests": [{"id": "6002984410123", "name": "רואה חשבון"}, {"id": "6003274244908", "name": "ייעוץ אסטרטגי"}, {"id": "6003649965713", "name": "הנהלת חשבונות"}, {"id": "6006252868071", "name": "Consulting firm"}]}, {"interests": [{"id": "6002884511422", "name": "עסק קטן (עסקים ופיננסים)"}, {"id": "6003184559502", "name": "Professional services"}, {"id": "6003280183843", "name": "פיתוח עסקי (פעילויות עסקיות)"}]}], "geo_locations": {"countries": ["IL"], "location_types": ["home"]}, "targeting_automation": {"advantage_audience": 0}}}
-  - מודעה 2026-W43-SA6 · form: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/1X6nb4slfdZlMDN", "created_time": "2026-10-18T20:28:40+0300", "updated_time": "2026-10-27T11:51:02+0200"}
-  - מודעה 2026-W43-SA8 · form: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/27W0WlzMKTJ5Gqn", "created_time": "2026-10-18T20:28:51+0300", "updated_time": "2026-10-27T11:50:58+0200"}
-  - מודעה 2026-W43-SA7 · form: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/2cEtCznSeaaIpGS", "created_time": "2026-10-18T20:28:46+0300", "updated_time": "2026-10-27T11:50:55+0200"}
-  - מודעה 2026-W41-SA4 · form: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/29RpccMVLfeVU8A", "created_time": "2026-10-04T13:11:47+0300", "updated_time": "2026-10-04T13:14:34+0300"}
-  - מודעה 2026-W40-SA3 · form: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/2lhSAMIOBQz0TzW", "created_time": "2026-10-03T14:25:38+0300", "updated_time": "2026-10-04T13:12:42+0300"}
-  - מודעה 2026-W40-SA2 · form: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/2zWbCkOtiRF4giQ", "created_time": "2026-10-03T14:25:42+0300", "updated_time": "2026-10-04T13:12:40+0300"}
-  - מודעה 2026-W40-SA3 · std: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/2kcolk7g5Z94ArM", "created_time": "2026-10-03T14:30:01+0300", "updated_time": "2026-10-03T14:51:25+0300"}
-  - מודעה 2026-W40-SA2 · std: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/ypaAk1u49vmO4oX", "created_time": "2026-10-03T14:30:05+0300", "updated_time": "2026-10-03T14:51:22+0300"}
-  - מודעה 2026-W40-SA3 · form: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/1XrXM9O68h0dEVj", "created_time": "2026-10-03T14:11:48+0300", "updated_time": "2026-10-03T14:17:57+0300"}
-  - מודעה 2026-W40-SA2 · form: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/2rJFh3jWrvYsYKb", "created_time": "2026-10-03T14:11:53+0300", "updated_time": "2026-10-03T14:14:52+0300"}
+  - מודעה 2026-W43-SA6 · form: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/2ZMJrQHWPOKvy8n", "created_time": "2026-10-18T20:28:40+0300", "updated_time": "2026-10-27T11:51:02+0200"}
+  - מודעה 2026-W43-SA8 · form: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/23RSdDanHt595NT", "created_time": "2026-10-18T20:28:51+0300", "updated_time": "2026-10-27T11:50:58+0200"}
+  - מודעה 2026-W43-SA7 · form: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/1XRisJtwQKctKr3", "created_time": "2026-10-18T20:28:46+0300", "updated_time": "2026-10-27T11:50:55+0200"}
+  - מודעה 2026-W41-SA4 · form: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/275Lu4IY4gIqcOs", "created_time": "2026-10-04T13:11:47+0300", "updated_time": "2026-10-04T13:14:34+0300"}
+  - מודעה 2026-W40-SA3 · form: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/qEKUCzoX2p7Qsvp", "created_time": "2026-10-03T14:25:38+0300", "updated_time": "2026-10-04T13:12:42+0300"}
+  - מודעה 2026-W40-SA2 · form: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/2axiwnsnFF5ROm0", "created_time": "2026-10-03T14:25:42+0300", "updated_time": "2026-10-04T13:12:40+0300"}
+  - מודעה 2026-W40-SA3 · std: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/28umgPtouXigjcW", "created_time": "2026-10-03T14:30:01+0300", "updated_time": "2026-10-03T14:51:25+0300"}
+  - מודעה 2026-W40-SA2 · std: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/1Uvcc6fdLIdZCIK", "created_time": "2026-10-03T14:30:05+0300", "updated_time": "2026-10-03T14:51:22+0300"}
+  - מודעה 2026-W40-SA3 · form: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/1YEo083Grjt5g0x", "created_time": "2026-10-03T14:11:48+0300", "updated_time": "2026-10-03T14:17:57+0300"}
+  - מודעה 2026-W40-SA2 · form: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/24NG1VljfhMXJCC", "created_time": "2026-10-03T14:11:53+0300", "updated_time": "2026-10-03T14:14:52+0300"}
 - קמפיין HK Studio · יועצים · כניסות לדף: {"id": "120251876259960740", "configured_status": "ACTIVE", "effective_status": "ACTIVE", "start_time": "2026-09-27T15:32:33+0300", "special_ad_categories": []}
   - קבוצה HK Studio · יועצים · כניסות לדף · קבוצה 1: {"effective_status": "PAUSED", "configured_status": "PAUSED", "learning_stage_info": {"attribution_windows": ["1d_click"], "last_sig_edit_ts": 1790568093}, "start_time": "2026-09-27T15:32:33+0300", "daily_budget": "5000", "bid_strategy": "LOWEST_COST_WITHOUT_CAP", "optimization_goal": "LANDING_PAGE_VIEWS", "billing_event": "IMPRESSIONS", "targeting": {"age_max": 65, "age_min": 28, "flexible_spec": [{"interests": [{"id": "6002984410123", "name": "רואה חשבון"}, {"id": "6003274244908", "name": "ייעוץ אסטרטגי"}, {"id": "6003649965713", "name": "הנהלת חשבונות"}, {"id": "6006252868071", "name": "Consulting firm"}]}, {"interests": [{"id": "6002884511422", "name": "עסק קטן (עסקים ופיננסים)"}, {"id": "6003184559502", "name": "Professional services"}, {"id": "6003280183843", "name": "פיתוח עסקי (פעילויות עסקיות)"}]}], "geo_locations": {"countries": ["IL"], "location_types": ["frequently_in", "home"]}, "targeting_automation": {"advantage_audience": 0}, "user_age_unknown": false}}
-  - מודעה 2026-W40-SA1 · live: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/254EnhWB2tz1Qay", "created_time": "2026-09-29T16:56:34+0300", "updated_time": "2026-10-01T00:17:55+0300"}
-  - מודעה 2026-W40-SA3 · live: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/28ZoQ9JU7UEEvZX", "created_time": "2026-09-29T16:56:46+0300", "updated_time": "2026-09-29T16:59:38+0300"}
-  - מודעה 2026-W40-SA2 · live: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/2aWFsJNnmiHyfJi", "created_time": "2026-09-29T16:56:41+0300", "updated_time": "2026-09-29T16:59:30+0300"}
-  - מודעה 2026-W40-SA1: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/29igNJcG1mGEB4B", "created_time": "2026-09-27T15:48:29+0300", "updated_time": "2026-09-29T16:58:20+0300"}
-  - מודעה 2026-W40-SA3: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/2beaES98JnQ6Yz3", "created_time": "2026-09-27T15:48:39+0300", "updated_time": "2026-09-29T16:58:18+0300"}
-  - מודעה 2026-W40-SA2: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/1YHbBir7DGrgPqJ", "created_time": "2026-09-27T15:48:34+0300", "updated_time": "2026-09-29T16:58:16+0300"}
-  - מודעה 2026-W40-SA1 · b: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/2iv7XDC2XArGqPw", "created_time": "2026-09-27T21:42:49+0300", "updated_time": "2026-09-28T09:46:34+0300"}
-  - מודעה 2026-W40-S3: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/24BEeeFcncGLzVG", "created_time": "2026-09-27T15:35:51+0300", "updated_time": "2026-09-28T07:04:02+0300"}
-  - מודעה 2026-W40-S2: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/2refJPHSLrXUgHc", "created_time": "2026-09-27T15:36:06+0300", "updated_time": "2026-09-28T07:03:58+0300"}
-  - מודעה 2026-W40-S5: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/2oMSkKyCv6LE5A1", "created_time": "2026-09-27T15:36:13+0300", "updated_time": "2026-09-28T07:03:51+0300"}
-  - מודעה 2026-W40-S4: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/1WQuPPu3ywYV3sE", "created_time": "2026-09-27T15:35:58+0300", "updated_time": "2026-09-28T07:03:33+0300"}
+  - מודעה 2026-W40-SA1 · live: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/1XIqtwQSoNWdWel", "created_time": "2026-09-29T16:56:34+0300", "updated_time": "2026-10-01T00:17:55+0300"}
+  - מודעה 2026-W40-SA3 · live: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/1SMS4a0lSTgvABs", "created_time": "2026-09-29T16:56:46+0300", "updated_time": "2026-09-29T16:59:38+0300"}
+  - מודעה 2026-W40-SA2 · live: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/29gn9AYPA6BtGts", "created_time": "2026-09-29T16:56:41+0300", "updated_time": "2026-09-29T16:59:30+0300"}
+  - מודעה 2026-W40-SA1: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/28LNivjyAnJ5t1j", "created_time": "2026-09-27T15:48:29+0300", "updated_time": "2026-09-29T16:58:20+0300"}
+  - מודעה 2026-W40-SA3: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/21kqRVOSHPTzbvf", "created_time": "2026-09-27T15:48:39+0300", "updated_time": "2026-09-29T16:58:18+0300"}
+  - מודעה 2026-W40-SA2: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/2o5aG2jpRu0m80x", "created_time": "2026-09-27T15:48:34+0300", "updated_time": "2026-09-29T16:58:16+0300"}
+  - מודעה 2026-W40-SA1 · b: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/2cBdZfQ6mDQ39zR", "created_time": "2026-09-27T21:42:49+0300", "updated_time": "2026-09-28T09:46:34+0300"}
+  - מודעה 2026-W40-S3: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/29NSRqVUc2dcvG4", "created_time": "2026-09-27T15:35:51+0300", "updated_time": "2026-09-28T07:04:02+0300"}
+  - מודעה 2026-W40-S2: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/2R9I3keOjJuPDMs", "created_time": "2026-09-27T15:36:06+0300", "updated_time": "2026-09-28T07:03:58+0300"}
+  - מודעה 2026-W40-S5: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/1XNZpxAgpZrsqOO", "created_time": "2026-09-27T15:36:13+0300", "updated_time": "2026-09-28T07:03:51+0300"}
+  - מודעה 2026-W40-S4: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/1YhZ8G0Ba7qwVDD", "created_time": "2026-09-27T15:35:58+0300", "updated_time": "2026-09-28T07:03:33+0300"}
 - קמפיין ‏קמפיין כספים AI טופס לידים || HK Money‏: {"id": "120234694036040740", "configured_status": "ACTIVE", "effective_status": "ACTIVE", "start_time": "2025-09-14T17:23:49+0300", "special_ad_categories": []}
   - קבוצה קהל פתוח || 25+ || מיקומים ידניים‏ || טסט 3: {"effective_status": "PAUSED", "configured_status": "PAUSED", "learning_stage_info": {"attribution_windows": ["1d_click"], "last_sig_edit_ts": 1768830384}, "start_time": "2026-01-19T15:46:18+0200", "daily_budget": "317", "bid_strategy": "LOWEST_COST_WITHOUT_CAP", "optimization_goal": "LEAD_GENERATION", "billing_event": "IMPRESSIONS", "targeting": {"age_max": 65, "age_min": 25, "age_range": [25, 65], "geo_locations": {"countries": ["IL"], "location_types": ["home", "recent"]}, "locales": [6, 17, 24, 29], "targeting_automation": {"advantage_audience": 1, "individual_setting": {"age": 1, "gender": 1}}, "publisher_platforms": ["facebook", "instagram"], "facebook_positions": ["feed", "story", "facebook_reels", "profile_feed"], "instagram_positions": ["stream", "story", "explore", "reels", "profile_feed", "profile_reels"], "device_platforms": ["mobile", "desktop"]}}
   - קבוצה ‏‏תחומי עניין בעלי עסקים ועצמאיים || 25+ ||  ‏Advantage+: {"effective_status": "PAUSED", "configured_status": "PAUSED", "learning_stage_info": {"attribution_windows": ["1d_click"], "last_sig_edit_ts": 1768485986}, "start_time": "2026-01-15T16:06:19+0200", "daily_budget": "317", "bid_strategy": "LOWEST_COST_WITHOUT_CAP", "optimization_goal": "LEAD_GENERATION", "billing_event": "IMPRESSIONS", "targeting": {"age_max": 65, "age_min": 25, "age_range": [25, 65], "flexible_spec": [{"interests": [{"id": "6002884511422", "name": "עסק קטן (עסקים ופיננסים)"}, {"id": "6003136069408", "name": "ארגונים קטנים ובינוניים (עסקים ופיננסים)"}, {"id": "6003214937861", "name": "עצמאים (משרות)"}, {"id": "6003371567474", "name": "יזמות (עסקים ופיננסים)"}, {"id": "6003374632277", "name": "פרילאנסרים (משרות)"}, {"id": "6003402305839", "name": "עסקים (עסקים ופיננסים)"}, {"id": "6003605501620", "name": "עסק ביתי (עסקים ופיננסים)"}], "behaviors": [{"id": "6002714898572", "name": "Small business owners"}, {"id": "6020530281783", "name": "Business page admins"}], "work_employers": [{"id": "104096132959364", "name": "Business"}, {"id": "109288035760640", "name": "Business Owner"}, {"id": "110967352262619", "name": "my own company"}, {"id": "111926488822704", "name": "Freelancer"}, {"id": "117014888316786", "name": "i have my own bussiness"}, {"id": "117677474946712", "name": "Owner/Manager/CEO"}, {"id": "133337610036491", "name": "Founder, Director, CEO"}, {"id": "137642586254132", "name": "Owner at own business"}, {"id": "138050029568986", "name": "Owner and Foun
   - קבוצה קהל פתוח || 25+ || מיקומים אוטומטים‏: {"effective_status": "PAUSED", "configured_status": "PAUSED", "learning_stage_info": {"attribution_windows": ["1d_click"], "last_sig_edit_ts": 1770588097}, "start_time": "2025-09-14T17:23:50+0300", "daily_budget": "5000", "bid_strategy": "LOWEST_COST_WITHOUT_CAP", "optimization_goal": "LEAD_GENERATION", "billing_event": "IMPRESSIONS", "targeting": {"age_max": 65, "age_min": 18, "age_range": [25, 65], "geo_locations": {"countries": ["IL"], "location_types": ["home", "recent"]}, "targeting_automation": {"advantage_audience": 1}}}
   - קבוצה ‏תחומי עניין בעלי עסקים ועצמאיים || 25+ || מיקומים ידניים: {"effective_status": "PAUSED", "configured_status": "PAUSED", "learning_stage_info": {"attribution_windows": ["1d_click"], "last_sig_edit_ts": 1793897938}, "start_time": "2025-09-14T17:23:49+0300", "daily_budget": "8500", "bid_strategy": "LOWEST_COST_WITHOUT_CAP", "optimization_goal": "LEAD_GENERATION", "billing_event": "IMPRESSIONS", "targeting": {"age_max": 65, "age_min": 25, "flexible_spec": [{"interests": [{"id": "6002884511422", "name": "עסק קטן (עסקים ופיננסים)"}, {"id": "6003136069408", "name": "ארגונים קטנים ובינוניים (עסקים ופיננסים)"}, {"id": "6003214937861", "name": "עצמאים (משרות)"}, {"id": "6003371567474", "name": "יזמות (עסקים ופיננסים)"}, {"id": "6003374632277", "name": "פרילאנסרים (משרות)"}, {"id": "6003402305839", "name": "עסקים (עסקים ופיננסים)"}, {"id": "6003605501620", "name": "עסק ביתי (עסקים ופיננסים)"}], "behaviors": [{"id": "6002714898572", "name": "Small business owners"}, {"id": "6020530281783", "name": "Business page admins"}], "work_employers": [{"id": "104096132959364", "name": "Business"}, {"id": "109288035760640", "name": "Business Owner"}, {"id": "110967352262619", "name": "my own company"}, {"id": "111926488822704", "name": "Freelancer"}, {"id": "117014888316786", "name": "i have my own bussiness"}, {"id": "137642586254132", "name": "Owner at own business"}, {"id": "1393087040960895", "name": "Business Owners"}, {"id": "140296506001448", "name": "Own Business"}, {"id": "164608847064376", "name": "Owner"}, {"id": "258016310916872", "name": "wor
-  - מודעה סרטון 2 תיקון - מהפכת ה AI: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/2264bYuSxCdvAMx", "created_time": "2025-09-14T17:23:57+0300", "updated_time": "2026-11-05T18:59:14+0200"}
-  - מודעה ‏סרטון 3 - אתה נוסע קרוב לשוליים: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/29Laz4yJSojH4Ac", "created_time": "2025-09-14T17:23:51+0300", "updated_time": "2026-11-05T18:59:14+0200"}
-  - מודעה סרטון 4 תיקון - בקיצור אני יושב במיקונוס: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/2eSQfQi2zm2uaep", "created_time": "2025-09-14T17:23:51+0300", "updated_time": "2026-11-05T18:59:11+0200"}
-  - מודעה ‏סרטון 3 - אתה נוסע קרוב לשוליים: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/2Qn54GWRyhUpsPy", "created_time": "2025-09-14T17:23:51+0300", "updated_time": "2026-04-16T17:22:38+0300"}
-  - מודעה סרטון 2 תיקון - מהפכת ה AI: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/28PelQUWVg0uG38", "created_time": "2025-09-14T17:23:51+0300", "updated_time": "2026-02-08T20:22:31+0200"}
-  - מודעה סרטון 4 תיקון - בקיצור אני יושב במיקונוס: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/2JNEKai5osf0rLV", "created_time": "2025-09-14T17:23:57+0300", "updated_time": "2026-02-08T20:22:17+0200"}
-  - מודעה ‏סרטון 3 - אתה נוסע קרוב לשוליים: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/1XhpzwSFCLAX83A", "created_time": "2026-01-19T15:46:19+0200", "updated_time": "2026-01-19T15:48:26+0200"}
-  - מודעה סרטון 4 תיקון - בקיצור אני יושב במיקונוס: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/1Xx4MIYVu9r3RiK", "created_time": "2026-01-19T15:46:19+0200", "updated_time": "2026-01-19T15:48:14+0200"}
-  - מודעה סרטון 2 תיקון - מהפכת ה AI: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/2cyZ8f5wWHtMWOZ", "created_time": "2026-01-19T15:46:19+0200", "updated_time": "2026-01-19T15:48:09+0200"}
-  - מודעה סרטון 2 תיקון - מהפכת ה AI: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/2oxe8knW69316DD", "created_time": "2026-01-15T16:06:21+0200", "updated_time": "2026-01-15T16:10:55+0200"}
-  - מודעה ‏סרטון 3 - אתה נוסע קרוב לשוליים: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/zgfFWbvPKQj2UN6", "created_time": "2026-01-15T16:06:21+0200", "updated_time": "2026-01-15T16:09:40+0200"}
-  - מודעה סרטון 4 תיקון - בקיצור אני יושב במיקונוס: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/35PZHIF6uozvyzf", "created_time": "2026-01-15T16:06:21+0200", "updated_time": "2026-01-15T16:08:57+0200"}
+  - מודעה סרטון 2 תיקון - מהפכת ה AI: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/2jRbbyD0qximg3m", "created_time": "2025-09-14T17:23:57+0300", "updated_time": "2026-11-05T18:59:14+0200"}
+  - מודעה ‏סרטון 3 - אתה נוסע קרוב לשוליים: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/1YcpuhkD5LSEgdr", "created_time": "2025-09-14T17:23:51+0300", "updated_time": "2026-11-05T18:59:14+0200"}
+  - מודעה סרטון 4 תיקון - בקיצור אני יושב במיקונוס: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/1YDYnAOje4gmrVz", "created_time": "2025-09-14T17:23:51+0300", "updated_time": "2026-11-05T18:59:11+0200"}
+  - מודעה ‏סרטון 3 - אתה נוסע קרוב לשוליים: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/2kcjJVKW3qTZOc4", "created_time": "2025-09-14T17:23:51+0300", "updated_time": "2026-04-16T17:22:38+0300"}
+  - מודעה סרטון 2 תיקון - מהפכת ה AI: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/1WQZPr8L5wKgHUY", "created_time": "2025-09-14T17:23:51+0300", "updated_time": "2026-02-08T20:22:31+0200"}
+  - מודעה סרטון 4 תיקון - בקיצור אני יושב במיקונוס: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/1YAUkE4gKstp5qN", "created_time": "2025-09-14T17:23:57+0300", "updated_time": "2026-02-08T20:22:17+0200"}
+  - מודעה ‏סרטון 3 - אתה נוסע קרוב לשוליים: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/2edu7sSVvGz60rH", "created_time": "2026-01-19T15:46:19+0200", "updated_time": "2026-01-19T15:48:26+0200"}
+  - מודעה סרטון 4 תיקון - בקיצור אני יושב במיקונוס: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/2bzTJ9k2WDH6AHQ", "created_time": "2026-01-19T15:46:19+0200", "updated_time": "2026-01-19T15:48:14+0200"}
+  - מודעה סרטון 2 תיקון - מהפכת ה AI: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/2aV7jVpLHRnWtHt", "created_time": "2026-01-19T15:46:19+0200", "updated_time": "2026-01-19T15:48:09+0200"}
+  - מודעה סרטון 2 תיקון - מהפכת ה AI: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/29C4Ic0cEjrf3X5", "created_time": "2026-01-15T16:06:21+0200", "updated_time": "2026-01-15T16:10:55+0200"}
+  - מודעה ‏סרטון 3 - אתה נוסע קרוב לשוליים: {"effective_status": "PAUSED", "configured_status": "PAUSED", "preview_shareable_link": "https://fb.me/z5cvfhkT37GsEvP", "created_time": "2026-01-15T16:06:21+0200", "updated_time": "2026-01-15T16:09:40+0200"}
+  - מודעה סרטון 4 תיקון - בקיצור אני יושב במיקונוס: {"effective_status": "ADSET_PAUSED", "configured_status": "ACTIVE", "preview_shareable_link": "https://fb.me/2t157QFHINVniVH", "created_time": "2026-01-15T16:06:21+0200", "updated_time": "2026-01-15T16:08:57+0200"}
 
 ## לידים לפי שעה (3 ימים אחרונים)
 
-- 2026-12-06 09:00 · קמפיין לידים אייל › סוכנות 010 · שלומי, אפשר להעביר מחר · 43s: 2
 - 2026-12-07 05:00 · ‏טופס לידים || ניהול תזרים || › וידיאו 1 || 3 טקסטים: 2
 - 2026-12-07 07:00 · קמפיין לידים אייל › סוכנות 010 · שלומי, אפשר להעביר מחר · 43s: 2
 - 2026-12-07 13:00 · קמפיין לידים אייל › סוכנות 010 · שלומי, אפשר להעביר מחר · 43s: 2
@@ -461,9 +460,13 @@
 - 2026-12-07 22:00 · ‏טופס לידים || ניהול תזרים || › וידיאו 1 || 3 טקסטים: 2
 - 2026-12-08 00:00 · קמפיין לידים אייל › סוכנות 010 · שלומי, אפשר להעביר מחר · 43s: 2
 - 2026-12-08 14:00 · ‏טופס לידים || ניהול תזרים || › וידיאו 1 || 3 טקסטים: 2
+- 2026-12-09 00:00 · קמפיין לידים אייל › KAI צ'אט 03 · משכורות ב-03:07 · 17s: 2
+- 2026-12-09 08:00 · ‏טופס לידים || ניהול תזרים || › וידיאו 1 || 3 טקסטים: 2
+- 2026-12-09 11:00 · ‏טופס לידים || ניהול תזרים || › וידיאו 1 || 3 טקסטים: 2
+- 2026-12-09 16:00 · ‏טופס לידים || ניהול תזרים || › וידיאו 1 || 3 טקסטים: 2
 
 ## פיקסל
 
 - פיקסל, משפך VSL דף נחיתה (4161502784179798): ירה לאחרונה 2026-05-10T12:24 · 3 ימים: אין אירועים
-- HK Pixel (1750634382895124): ירה לאחרונה 2026-12-09T01:35 · 3 ימים: PageView 24
+- HK Pixel (1750634382895124): ירה לאחרונה 2026-12-09T20:35 · 3 ימים: PageView 19
 
