@@ -1,5 +1,5 @@
 {
- "generated": "16.12.2026 11:56",
+ "generated": "16.12.2026 13:55",
  "account": {
   "name": "HK",
   "currency": "ILS",
@@ -1677,14 +1677,14 @@
     "landing_page_views": 1.0
    },
    "lifetime": {
-    "spend": 29418.8,
-    "impressions": 266717,
+    "spend": 29424.73,
+    "impressions": 266742,
     "reach": 51947,
     "clicks": 5212,
-    "ctr": 1.954131,
-    "cpc": 5.644436,
+    "ctr": 1.953948,
+    "cpc": 5.645574,
     "leads": 492.0,
-    "cost_per_lead": 59.794309,
+    "cost_per_lead": 59.806362,
     "landing_page_views": 3.0
    },
    "ads_last7": [
@@ -2149,14 +2149,14 @@
     {
      "adset": "‏‏‏קהל פתוח || 25+ || מיקומים אוטומטים || סרטונים 1-10",
      "name": "וידיאו 1 || 3 טקסטים",
-     "spend": 21811.79,
-     "impressions": 178435,
-     "reach": 45244,
+     "spend": 21817.72,
+     "impressions": 178460,
+     "reach": 45243,
      "clicks": 2767,
-     "ctr": 1.550705,
-     "cpc": 7.88283,
+     "ctr": 1.550488,
+     "cpc": 7.884973,
      "leads": 368.0,
-     "cost_per_lead": 59.271168,
+     "cost_per_lead": 59.287283,
      "landing_page_views": 3.0
     },
     {
@@ -3826,12 +3826,12 @@
  },
  "today": {
   "120216039932250740": {
-   "spend": 36.84,
-   "impressions": 134,
-   "reach": 123,
+   "spend": 42.77,
+   "impressions": 159,
+   "reach": 147,
    "clicks": 1,
-   "ctr": 0.746269,
-   "cpc": 36.84,
+   "ctr": 0.628931,
+   "cpc": 42.77,
    "leads": 0.0,
    "cost_per_lead": null,
    "landing_page_views": 0.0
