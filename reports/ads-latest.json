@@ -1,10 +1,10 @@
 {
- "generated": "18.12.2026 03:42",
+ "generated": "18.12.2026 07:52",
  "account": {
   "name": "HK",
   "currency": "ILS",
   "account_status": 1,
-  "amount_spent": "9947567",
+  "amount_spent": "9947601",
   "id": "act_1886192278456348"
  },
  "campaigns": [
@@ -1655,36 +1655,36 @@
     }
    ],
    "last7": {
-    "spend": 740.41,
-    "impressions": 3253,
+    "spend": 740.75,
+    "impressions": 3254,
     "reach": 2106,
     "clicks": 45,
-    "ctr": 1.383338,
-    "cpc": 16.453556,
+    "ctr": 1.382913,
+    "cpc": 16.461111,
     "leads": 7.0,
-    "cost_per_lead": 105.772857,
+    "cost_per_lead": 105.821429,
     "landing_page_views": 0.0
    },
    "last30": {
-    "spend": 3039.36,
-    "impressions": 15208,
+    "spend": 3039.7,
+    "impressions": 15209,
     "reach": 6387,
     "clicks": 262,
-    "ctr": 1.722777,
-    "cpc": 11.600611,
+    "ctr": 1.722664,
+    "cpc": 11.601908,
     "leads": 38.0,
-    "cost_per_lead": 79.983158,
+    "cost_per_lead": 79.992105,
     "landing_page_views": 1.0
    },
    "lifetime": {
-    "spend": 29593.19,
-    "impressions": 267375,
+    "spend": 29596.98,
+    "impressions": 267396,
     "reach": 52024,
     "clicks": 5220,
-    "ctr": 1.952314,
-    "cpc": 5.669193,
+    "ctr": 1.952161,
+    "cpc": 5.66992,
     "leads": 493.0,
-    "cost_per_lead": 60.026755,
+    "cost_per_lead": 60.034442,
     "landing_page_views": 3.0
    },
    "ads_last7": [
@@ -1692,14 +1692,14 @@
      "id": "120217396577080740",
      "adset": "‏‏‏קהל פתוח || 25+ || מיקומים אוטומטים || סרטונים 1-10",
      "name": "וידיאו 1 || 3 טקסטים",
-     "spend": 740.41,
-     "impressions": 3253,
+     "spend": 740.75,
+     "impressions": 3254,
      "reach": 2106,
      "clicks": 45,
-     "ctr": 1.383338,
-     "cpc": 16.453556,
+     "ctr": 1.382913,
+     "cpc": 16.461111,
      "leads": 7.0,
-     "cost_per_lead": 105.772857,
+     "cost_per_lead": 105.821429,
      "landing_page_views": 0.0
     }
    ],
@@ -2149,14 +2149,14 @@
     {
      "adset": "‏‏‏קהל פתוח || 25+ || מיקומים אוטומטים || סרטונים 1-10",
      "name": "וידיאו 1 || 3 טקסטים",
-     "spend": 21986.18,
-     "impressions": 179093,
+     "spend": 21989.97,
+     "impressions": 179114,
      "reach": 45302,
      "clicks": 2775,
-     "ctr": 1.549474,
-     "cpc": 7.922948,
+     "ctr": 1.549293,
+     "cpc": 7.924314,
      "leads": 369.0,
-     "cost_per_lead": 59.583144,
+     "cost_per_lead": 59.593415,
      "landing_page_views": 3.0
     },
     {
@@ -3826,12 +3826,12 @@
  },
  "today": {
   "120216039932250740": {
-   "spend": 4.7,
-   "impressions": 28,
-   "reach": 28,
+   "spend": 8.15,
+   "impressions": 48,
+   "reach": 48,
    "clicks": 1,
-   "ctr": 3.571429,
-   "cpc": 4.7,
+   "ctr": 2.083333,
+   "cpc": 8.15,
    "leads": 0.0,
    "cost_per_lead": null,
    "landing_page_views": 0.0
