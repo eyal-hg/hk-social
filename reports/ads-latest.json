@@ -1,5 +1,5 @@
 {
- "generated": "22.12.2026 05:29",
+ "generated": "22.12.2026 08:59",
  "account": {
   "name": "HK",
   "currency": "ILS",
@@ -1648,14 +1648,14 @@
     "landing_page_views": 0.0
    },
    "lifetime": {
-    "spend": 29985.34,
-    "impressions": 268990,
+    "spend": 30006.39,
+    "impressions": 269030,
     "reach": 52237,
-    "clicks": 5252,
-    "ctr": 1.952489,
-    "cpc": 5.709318,
+    "clicks": 5253,
+    "ctr": 1.95257,
+    "cpc": 5.712239,
     "leads": 497.0,
-    "cost_per_lead": 60.332676,
+    "cost_per_lead": 60.37503,
     "landing_page_views": 3.0
    },
    "ads_last7": [
@@ -2120,14 +2120,14 @@
     {
      "adset": "‏‏‏קהל פתוח || 25+ || מיקומים אוטומטים || סרטונים 1-10",
      "name": "וידיאו 1 || 3 טקסטים",
-     "spend": 22378.33,
-     "impressions": 180708,
+     "spend": 22399.38,
+     "impressions": 180748,
      "reach": 45564,
-     "clicks": 2807,
-     "ctr": 1.553335,
-     "cpc": 7.97233,
+     "clicks": 2808,
+     "ctr": 1.553544,
+     "cpc": 7.976987,
      "leads": 373.0,
-     "cost_per_lead": 59.995523,
+     "cost_per_lead": 60.051957,
      "landing_page_views": 3.0
     },
     {
@@ -3797,14 +3797,14 @@
  },
  "today": {
   "120216039932250740": {
-   "spend": 27.06,
-   "impressions": 62,
-   "reach": 59,
-   "clicks": 3,
-   "ctr": 4.83871,
-   "cpc": 9.02,
+   "spend": 48.11,
+   "impressions": 102,
+   "reach": 96,
+   "clicks": 4,
+   "ctr": 3.921569,
+   "cpc": 12.0275,
    "leads": 1.0,
-   "cost_per_lead": 27.06,
+   "cost_per_lead": 48.11,
    "landing_page_views": 0.0
   }
  },
@@ -3843,7 +3843,7 @@
    "name": "HK Pixel",
    "last_fired_time": "2026-12-22T00:58:39+0200",
    "events_3d": {
-    "PageView": 31
+    "PageView": 32
    }
   }
  ],
