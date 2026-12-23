@@ -1,10 +1,10 @@
 {
- "generated": "22.12.2026 13:15",
+ "generated": "23.12.2026 04:52",
  "account": {
   "name": "HK",
   "currency": "ILS",
   "account_status": 1,
-  "amount_spent": "9984546",
+  "amount_spent": "9997000",
   "id": "act_1886192278456348"
  },
  "campaigns": [
@@ -376,14 +376,14 @@
     "landing_page_views": 0.0
    },
    "last30": {
-    "spend": 3783.29,
-    "impressions": 21642,
-    "reach": 7646,
-    "clicks": 382,
-    "ctr": 1.765086,
-    "cpc": 9.903901,
+    "spend": 3608.58,
+    "impressions": 20173,
+    "reach": 7536,
+    "clicks": 359,
+    "ctr": 1.779606,
+    "cpc": 10.051755,
     "leads": 19.0,
-    "cost_per_lead": 199.120526,
+    "cost_per_lead": 189.925263,
     "landing_page_views": 1.0
    },
    "lifetime": {
@@ -1626,36 +1626,36 @@
     }
    ],
    "last7": {
-    "spend": 706.46,
-    "impressions": 2936,
-    "reach": 1916,
-    "clicks": 48,
-    "ctr": 1.634877,
-    "cpc": 14.717917,
+    "spend": 700.71,
+    "impressions": 2718,
+    "reach": 1770,
+    "clicks": 47,
+    "ctr": 1.729213,
+    "cpc": 14.908723,
     "leads": 5.0,
-    "cost_per_lead": 141.292,
+    "cost_per_lead": 140.142,
     "landing_page_views": 0.0
    },
    "last30": {
-    "spend": 3039.86,
-    "impressions": 15052,
-    "reach": 6393,
-    "clicks": 245,
-    "ctr": 1.627691,
-    "cpc": 12.407592,
-    "leads": 36.0,
-    "cost_per_lead": 84.440556,
+    "spend": 3046.33,
+    "impressions": 14739,
+    "reach": 6348,
+    "clicks": 244,
+    "ctr": 1.655472,
+    "cpc": 12.484959,
+    "leads": 35.0,
+    "cost_per_lead": 87.038,
     "landing_page_views": 0.0
    },
    "lifetime": {
-    "spend": 30013.87,
-    "impressions": 269065,
-    "reach": 52237,
-    "clicks": 5253,
-    "ctr": 1.952316,
-    "cpc": 5.713663,
+    "spend": 30097.99,
+    "impressions": 269344,
+    "reach": 52266,
+    "clicks": 5258,
+    "ctr": 1.95215,
+    "cpc": 5.724228,
     "leads": 497.0,
-    "cost_per_lead": 60.39008,
+    "cost_per_lead": 60.559336,
     "landing_page_views": 3.0
    },
    "ads_last7": [
@@ -1663,14 +1663,14 @@
      "id": "120217396577080740",
      "adset": "‏‏‏קהל פתוח || 25+ || מיקומים אוטומטים || סרטונים 1-10",
      "name": "וידיאו 1 || 3 טקסטים",
-     "spend": 706.46,
-     "impressions": 2936,
-     "reach": 1916,
-     "clicks": 48,
-     "ctr": 1.634877,
-     "cpc": 14.717917,
+     "spend": 700.71,
+     "impressions": 2718,
+     "reach": 1770,
+     "clicks": 47,
+     "ctr": 1.729213,
+     "cpc": 14.908723,
      "leads": 5.0,
-     "cost_per_lead": 141.292,
+     "cost_per_lead": 140.142,
      "landing_page_views": 0.0
     }
    ],
@@ -2120,14 +2120,14 @@
     {
      "adset": "‏‏‏קהל פתוח || 25+ || מיקומים אוטומטים || סרטונים 1-10",
      "name": "וידיאו 1 || 3 טקסטים",
-     "spend": 22406.86,
-     "impressions": 180783,
-     "reach": 45564,
-     "clicks": 2808,
-     "ctr": 1.553243,
-     "cpc": 7.979651,
+     "spend": 22490.98,
+     "impressions": 181062,
+     "reach": 45585,
+     "clicks": 2813,
+     "ctr": 1.553611,
+     "cpc": 7.995371,
      "leads": 373.0,
-     "cost_per_lead": 60.072011,
+     "cost_per_lead": 60.297534,
      "landing_page_views": 3.0
     },
     {
@@ -3797,25 +3797,18 @@
  },
  "today": {
   "120216039932250740": {
-   "spend": 55.59,
-   "impressions": 137,
-   "reach": 122,
-   "clicks": 4,
-   "ctr": 2.919708,
-   "cpc": 13.8975,
-   "leads": 1.0,
-   "cost_per_lead": 55.59,
+   "spend": 15.17,
+   "impressions": 42,
+   "reach": 41,
+   "clicks": 0,
+   "ctr": 0.0,
+   "cpc": 0.0,
+   "leads": 0.0,
+   "cost_per_lead": null,
    "landing_page_views": 0.0
   }
  },
  "lead_times": [
-  {
-   "date": "2026-12-19",
-   "hour": "09:00",
-   "campaign": "‏טופס לידים || ניהול תזרים ||",
-   "ad": "וידיאו 1 || 3 טקסטים",
-   "leads": 2
-  },
   {
    "date": "2026-12-20",
    "hour": "02:00",
@@ -3826,6 +3819,13 @@
   {
    "date": "2026-12-21",
    "hour": "22:00",
+   "campaign": "‏טופס לידים || ניהול תזרים ||",
+   "ad": "וידיאו 1 || 3 טקסטים",
+   "leads": 2
+  },
+  {
+   "date": "2026-12-22",
+   "hour": "05:00",
    "campaign": "‏טופס לידים || ניהול תזרים ||",
    "ad": "וידיאו 1 || 3 טקסטים",
    "leads": 2
@@ -3841,36 +3841,36 @@
   {
    "id": "1750634382895124",
    "name": "HK Pixel",
-   "last_fired_time": "2026-12-22T00:58:39+0200",
+   "last_fired_time": "2026-12-22T18:39:48+0200",
    "events_3d": {
     "PageView": 33
    }
   }
  ],
  "yesterday": {
-  "date": "21.12.2026",
+  "date": "22.12.2026",
   "campaigns": {
    "120216039932250740": {
-    "spend": 110.61,
-    "impressions": 393,
-    "reach": 334,
-    "clicks": 11,
-    "ctr": 2.798982,
-    "cpc": 10.055455,
+    "spend": 124.54,
+    "impressions": 374,
+    "reach": 333,
+    "clicks": 9,
+    "ctr": 2.406417,
+    "cpc": 13.837778,
     "leads": 1.0,
-    "cost_per_lead": 110.61,
+    "cost_per_lead": 124.54,
     "landing_page_views": 0.0
    }
   },
   "total": {
-   "spend": 110.61,
-   "impressions": 393,
-   "reach": 334,
-   "clicks": 11,
-   "ctr": 2.7989821882951653,
-   "cpc": 10.055454545454545,
+   "spend": 124.54,
+   "impressions": 374,
+   "reach": 333,
+   "clicks": 9,
+   "ctr": 2.406417112299465,
+   "cpc": 13.837777777777779,
    "leads": 1.0,
-   "cost_per_lead": 110.61,
+   "cost_per_lead": 124.54,
    "landing_page_views": 0.0
   }
  }
