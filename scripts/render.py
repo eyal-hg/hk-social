@@ -44,7 +44,7 @@ def slide_posts(post):
     n = len(post["slides"])
     out = []
     for i, sl in enumerate(post["slides"], 1):
-        d = dict(base, cta="", **sl)
+        d = {**base, "cta": "", **sl}
         d["id"] = f"{post['id']}-{i}"
         d["page_no"] = f"{i} / {n}"
         d["swipe"] = i < n
