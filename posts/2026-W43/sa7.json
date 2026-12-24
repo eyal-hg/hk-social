@@ -30,9 +30,10 @@
   "channels": [
     "facebook"
   ],
-  "status": "pending",
+  "status": "published",
   "url": "studio.hak.co.il",
   "dark": true,
-  "note": "אייל 18.10: \"עוד כיוונים כמו sa6 אבל תדגיש ai ומערכת ai מתקדמת + הכל שקוף\" — כיוון: מערכת AI מתקדמת לכל לקוח. בלי מערכת (nomock). pending — לא עולה עד שאייל מאשר.",
-  "nomock": true
+  "note": "אייל 18.10: \"עוד כיוונים כמו sa6 אבל תדגיש ai ומערכת ai מתקדמת + הכל שקוף\" — כיוון: מערכת AI מתקדמת לכל לקוח. בלי מערכת (nomock). pending — לא עולה עד שאייל מאשר. | 24.12: הסטטוס תוקן ל-published. רצה כמודעת טופס בקמפיין «HK Studio · יועצים · טופס לידים» מ-18.10 (ads/plans/2026-10-18-studio-relaunch.json). לא פוסט בדף.",
+  "nomock": true,
+  "published_at": "2026-10-18T20:28+03:00"
 }

@@ -38,8 +38,22 @@ def safe_inline(text):
     return re.sub(r"&lt;(/?)(em|span)&gt;", r"<\1\2>", esc)
 
 
+def slide_posts(post):
+    """A carousel post ("slides": [...]) becomes one small post per slide: <id>-1, <id>-2, ..."""
+    base = {k: v for k, v in post.items() if k in ("logo", "url", "page")}
+    n = len(post["slides"])
+    out = []
+    for i, sl in enumerate(post["slides"], 1):
+        d = dict(base, cta="", **sl)
+        d["id"] = f"{post['id']}-{i}"
+        d["page_no"] = f"{i} / {n}"
+        d["swipe"] = i < n
+        out.append(d)
+    return out
+
+
 def render(post, chrome):
-    data = {k: v for k, v in post.items() if k in ("layout", "kicker", "body", "logo", "photo", "chat", "steps", "left", "right", "url", "kicker_size", "nomock")}
+    data = {k: v for k, v in post.items() if k in ("layout", "kicker", "body", "logo", "photo", "chat", "steps", "left", "right", "url", "kicker_size", "nomock", "page_no", "swipe")}
     if post.get("aud"):  # שורת קהל היעד בקריאייטיבים של הסטודיו — טקסט בלבד
         data["aud"] = html.escape(post["aud"], quote=False)
     data["title"] = safe_inline(post.get("title", ""))
@@ -76,8 +90,14 @@ def main():
         if post.get("image") == "custom":  # the image was designed by hand and committed to out/ as is
             continue
         jpg = OUT / f"{post['id']}.jpg"
-        if force or not jpg.exists() or jpg.stat().st_mtime < p.stat().st_mtime:
-            print("render", post["id"], "->", render(post, chrome).name)
+        if not (force or not jpg.exists() or jpg.stat().st_mtime < p.stat().st_mtime):
+            continue
+        if post.get("slides"):  # carousel: one image per slide; <id>.jpg is the cover (slide 1)
+            for sl in slide_posts(post):
+                print("render", sl["id"], "->", render(sl, chrome).name)
+            shutil.copyfile(OUT / f"{post['id']}-1.jpg", jpg)
+            continue
+        print("render", post["id"], "->", render(post, chrome).name)
 
 
 if __name__ == "__main__":

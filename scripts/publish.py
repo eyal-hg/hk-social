@@ -65,6 +65,12 @@ def to_facebook(post, ptoken, page_id):
         r = call("POST", f"{page_id}/videos", file_url=video_url(post), description=caption(post),
                  title=post.get("video_title", ""), access_token=ptoken)
         return r.get("id")
+    if post.get("slides"):  # carousel: upload each slide unpublished, then one feed post with all of them attached
+        media = {}
+        for i in range(len(post["slides"])):
+            ph = call("POST", f"{page_id}/photos", url=f"{IMAGE_BASE}/{post['id']}-{i + 1}.jpg", published="false", access_token=ptoken)
+            media[f"attached_media[{i}]"] = json.dumps({"media_fbid": ph["id"]})
+        return call("POST", f"{page_id}/feed", message=caption(post), access_token=ptoken, **media)["id"]
     extra = {"published": "false"} if post.get("dark") else {}  # dark post: exists for ads only, never in the feed
     r = call("POST", f"{page_id}/photos", url=f"{IMAGE_BASE}/{post['id']}.jpg", message=caption(post), access_token=ptoken, **extra)
     return r.get("post_id") or r.get("id")
@@ -75,6 +81,11 @@ def to_instagram(post, ig_id):
         c = call("POST", f"{ig_id}/media", media_type="REELS", video_url=video_url(post), caption=caption(post),
                  share_to_feed="true", access_token=TOKEN)["id"]
         tries = 60
+    elif post.get("slides"):  # carousel: one child container per slide (Instagram allows 2-10)
+        kids = [call("POST", f"{ig_id}/media", image_url=f"{IMAGE_BASE}/{post['id']}-{i + 1}.jpg", is_carousel_item="true", access_token=TOKEN)["id"]
+                for i in range(len(post["slides"]))]
+        c = call("POST", f"{ig_id}/media", media_type="CAROUSEL", children=",".join(kids), caption=caption(post), access_token=TOKEN)["id"]
+        tries = 30
     else:
         c = call("POST", f"{ig_id}/media", image_url=f"{IMAGE_BASE}/{post['id']}.jpg", caption=caption(post), access_token=TOKEN)["id"]
         tries = 20

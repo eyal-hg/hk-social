@@ -95,7 +95,7 @@ PAGE = """<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8">
 <div class="sh-top"><div><a href="index.html">← כל העמודים</a></div><div><b>%(title)s</b> <span class="sh-sub">%(sub)s · %(site)s</span></div></div>
 <div class="sh-tabs" role="tablist">
   <button role="tab" aria-selected="true" aria-controls="plan">תוכנית שיווק</button>
-  <button role="tab" aria-selected="false" aria-controls="posts">פוסטים</button>
+  <button role="tab" aria-selected="false" aria-controls="posts">פוסטים</button>%(caltab)s
 </div>
 <section class="sh-panel" id="plan" role="tabpanel">%(plan)s</section>
 <section class="sh-panel" id="posts" role="tabpanel" hidden>
@@ -103,12 +103,13 @@ PAGE = """<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="utf-8">
   <h2 class="sh-h">הפוסטים שהיו</h2>%(past)s
   <h2 class="sh-h">מודעות ממומנות <small class="st">— לא מופיעות בפיד</small></h2>%(ads)s
 </section>
+%(calpanel)s
 <script>
 (function(){
   var tabs=document.querySelectorAll('[role=tab]');
   function show(id){ tabs.forEach(function(t){ var on=t.getAttribute('aria-controls')===id; t.setAttribute('aria-selected',on); document.getElementById(t.getAttribute('aria-controls')).hidden=!on; }); }
   tabs.forEach(function(t){ t.addEventListener('click',function(){ show(t.getAttribute('aria-controls')); history.replaceState(null,'','#'+t.getAttribute('aria-controls')); }); });
-  if(location.hash==='#posts') show('posts');
+  if(location.hash==='#posts') show('posts'); if(location.hash==='#cal'&&document.getElementById('cal')) show('cal');
 })();
 </script></body></html>"""
 
@@ -276,6 +277,91 @@ CONSULTANTS = r"""<!DOCTYPE html><html lang="he" dir="rtl"><head><meta charset="
 </script></body></html>"""
 
 
+CAL_CSS = r'''
+.cal-top{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin:0 0 22px}
+.cal-box{border:1px solid var(--line);border-radius:14px;padding:14px 16px;background:var(--bg)}
+.cal-box h3{font-family:Rubik,Heebo,sans-serif;color:var(--navy);margin:0 0 8px;font-size:17px}
+.cal-box ul{margin:0;padding-inline-start:18px;font-size:14px}.cal-box li{margin-bottom:4px}.cal-box small{color:var(--muted)}
+.cal-m{font-family:Rubik,Heebo,sans-serif;color:#fff;background:var(--navy-2);border-radius:12px;padding:12px 16px;margin:30px 0 6px;font-size:19px}
+.cal-m small{display:block;font-weight:400;font-size:13.5px;color:var(--blue)}
+.cal-w{font-family:Rubik,Heebo,sans-serif;color:var(--navy);margin:20px 0 8px;font-size:16px;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.cal-w button,.cal-bar button{font:inherit;font-size:13px;font-weight:700;padding:6px 12px;border-radius:9px;border:1px solid var(--navy);background:#fff;color:var(--navy);cursor:pointer}
+.cal-d{display:grid;grid-template-columns:86px 1fr auto;gap:12px;align-items:start;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;background:#fff}
+.cal-d.ok{border-color:var(--good);background:rgba(46,158,107,.06)}.cal-d.no{border-color:var(--bad);background:rgba(192,57,43,.05)}
+.cal-dt b{display:block;font-family:Rubik,Heebo,sans-serif;color:var(--navy);font-size:18px;line-height:1.1}.cal-dt span{font-size:13px;color:var(--muted)}
+.cal-b{min-width:0}.cal-b h4{margin:0 0 2px;font-size:15.5px;color:var(--ink)}.cal-b p{margin:2px 0 0;font-size:13.5px;color:var(--muted)}
+.cal-f{display:inline-block;font-size:12px;font-weight:700;padding:2px 9px;border-radius:50px;background:var(--tint);color:var(--navy);margin-inline-end:6px}
+.cal-f.v{background:rgba(57,171,226,.2)}.cal-f.p{background:rgba(228,131,117,.22);color:#a8483a}.cal-f.c{background:var(--navy);color:#fff}
+.cal-s{font-size:12px;font-weight:700;color:var(--muted)}.cal-s.r{color:var(--good)}.cal-s.t{color:#b0741a}
+.cal-th{display:flex;gap:6px;overflow-x:auto;margin-top:8px}.cal-th img{height:150px;border-radius:8px;border:1px solid var(--line);flex:0 0 auto;cursor:zoom-in}
+.cal-cap{white-space:pre-line;font-size:13px;color:var(--ink);background:var(--bg);border-radius:8px;padding:8px 10px;margin-top:8px}
+.cal-a{display:flex;flex-direction:column;gap:6px;min-width:120px}.cal-a .bt{display:flex;gap:6px}
+.cal-a button{font:inherit;font-size:13px;font-weight:700;flex:1;padding:6px 8px;border-radius:9px;border:1px solid var(--line);background:#fff;cursor:pointer;color:var(--ink)}
+.cal-a button.on.y{background:var(--good);border-color:var(--good);color:#fff}.cal-a button.on.n{background:var(--bad);border-color:var(--bad);color:#fff}
+.cal-a input{font:inherit;font-size:13px;padding:6px 8px;border:1px solid var(--line);border-radius:9px;width:100%}
+.cal-bar{position:sticky;bottom:0;background:#fff;border-top:2px solid var(--navy);padding:12px 4px;display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:20px}
+.cal-bar button.main{background:var(--navy);color:#fff;font-size:15px;padding:10px 18px}.cal-bar span{font-size:14px;color:var(--muted)}
+.cal-zoom{position:fixed;inset:0;background:rgba(8,47,77,.9);display:none;place-items:center;z-index:50;cursor:zoom-out}.cal-zoom img{max-height:94vh;max-width:94vw;border-radius:10px}
+@media(max-width:640px){.cal-d{grid-template-columns:1fr}.cal-a{flex-direction:row;flex-wrap:wrap}.cal-th img{height:120px}}
+'''
+CAL_JS = r'''
+(function(){
+  var K='hk-cal-decisions', D={}; try{D=JSON.parse(localStorage.getItem(K)||'{}')}catch(e){}
+  function save(){try{localStorage.setItem(K,JSON.stringify(D))}catch(e){} paint()}
+  function paint(){var y=0,n=0;document.querySelectorAll('.cal-d').forEach(function(r){var d=D[r.dataset.id]||{};r.classList.toggle('ok',d.v==='y');r.classList.toggle('no',d.v==='n');
+    r.querySelector('.y').classList.toggle('on',d.v==='y');r.querySelector('.n').classList.toggle('on',d.v==='n');var i=r.querySelector('input');if(document.activeElement!==i)i.value=d.t||'';if(d.v==='y')y++;if(d.v==='n')n++});
+    var c=document.getElementById('calcount');if(c)c.textContent='סומנו: '+y+' מאושרים, '+n+' לתיקון';}
+  document.addEventListener('click',function(e){var b=e.target.closest('.cal-a button');if(b){var r=b.closest('.cal-d'),id=r.dataset.id,v=b.classList.contains('y')?'y':'n';D[id]=D[id]||{};D[id].v=D[id].v===v?'':v;save();return}
+    var w=e.target.closest('[data-week]');if(w){document.querySelectorAll('.cal-d[data-w="'+w.dataset.week+'"]').forEach(function(r){D[r.dataset.id]=D[r.dataset.id]||{};D[r.dataset.id].v='y'});save();return}
+    var im=e.target.closest('.cal-th img');var z=document.getElementById('calzoom');if(im){z.firstChild.src=im.src;z.style.display='grid';return} if(e.target.closest('#calzoom')){z.style.display='none';return}
+    if(e.target.id==='calcopy'){var L=['החלטות על לוח הסושיאל של HK Studio:'];document.querySelectorAll('.cal-d').forEach(function(r){var d=D[r.dataset.id];if(d&&(d.v||d.t))L.push(r.dataset.id+' ('+r.dataset.date+') — '+(d.v==='y'?'מאושר':d.v==='n'?'לתקן':'הערה')+(d.t?': '+d.t:''))});
+      var t=L.join('\n');(navigator.clipboard?navigator.clipboard.writeText(t):Promise.reject()).then(function(){e.target.textContent='הועתק. להדביק לקלוד בצ׳אט';},function(){prompt('להעתיק:',t)})}
+    if(e.target.id==='calclear'&&confirm('לנקות את כל הסימונים?')){D={};save()}});
+  document.addEventListener('input',function(e){var i=e.target.closest('.cal-a input');if(i){var id=i.closest('.cal-d').dataset.id;D[id]=D[id]||{};D[id].t=i.value;try{localStorage.setItem(K,JSON.stringify(D))}catch(x){}}});
+  paint();
+})();
+'''
+
+def calendar_html(key, posts):
+    """לוח תוכן (content/calendar-<page>.json): יום-יום, עם תמונות הפוסטים המוכנים וסימון אישור שנשמר בדפדפן ומועתק לצ'אט."""
+    f = ROOT / "content" / f"calendar-{key}.json"
+    if not f.exists():
+        return ""
+    cal = json.loads(f.read_text(encoding="utf-8"))
+    status = {p["id"]: p.get("status", "pending") for p in posts}
+    e = html.escape
+    dm = lambda d: f"{int(d[8:10])}.{int(d[5:7])}"
+    out = [f'<h2 class="sh-h">{e(cal["title"])} <small class="st">· מ-{dm(cal["start"])} עד {dm(cal["end"])} · עודכן {dm(cal["updated"])}</small></h2>',
+           '<p class="st" style="margin:0 0 14px;font-size:14px">מסמנים «מאשר» או «לתקן» ליד כל יום, כותבים הערה אם צריך, ולוחצים למטה «העתק את ההחלטות». את הטקסט מדביקים לקלוד, והוא מעדכן את המכונה. פוסט עולה רק אחרי אישור.</p>',
+           '<div class="cal-top">']
+    out.append('<div class="cal-box"><h3>הקצב השבועי</h3><ul>' + "".join(f"<li><b>{e(a)}</b> · {e(b)}<br><small>{e(c)}</small></li>" for a, b, c in cal["rhythm"]) + "</ul></div>")
+    out.append('<div class="cal-box"><h3>ימי צילום · אייל ואופיר</h3><ul>' + "".join(
+        f"<li><b>{dm(s['date'])}</b> · {e(s['name'])} · {e(s['len'])}<br><small>{e(s['covers'])}</small><ul>" + "".join(f"<li>{e(c)}" + ("<br><small>" + e(" · ".join(s["points"][i])) + "</small>" if s.get("points") else "") + "</li>" for i, c in enumerate(s["clips"])) + "</ul></li>" for s in cal["sessions"]) + "</ul></div>")
+    out.append('<div class="cal-box"><h3>מועדי אישור</h3><ul>' + "".join(f"<li><b>{dm(a['date'])}</b> · {e(a['what'])}</li>" for a in cal["approvals"]) + "</ul></div></div>")
+    month_of = {w: m for m in cal["months"] for w in range(m["from"], m["to"] + 1)}
+    seen_m, seen_w = set(), set()
+    for it in cal["items"]:
+        w = it["week"]; m = month_of[w]
+        if m["name"] not in seen_m:
+            seen_m.add(m["name"]); out.append(f'<div class="cal-m">{e(m["name"])}<small>{e(m["theme"])}</small></div>')
+        if w not in seen_w:
+            seen_w.add(w); out.append(f'<div class="cal-w"><span>שבוע {w}</span><button type="button" data-week="{w}">לאשר את כל השבוע</button></div>')
+        st = status.get(it["id"]); state = STATUS.get(st, st) if st and st != "pending" else it["state"]
+        fc = "c" if "קרוסלה" in it["format"] else "v" if "סרטון" in it["format"] else "p" if "למצלמה" in it["format"] else ""
+        sc = "r" if state in ("מוכן לאישור", "מאושר", "פורסם") else "t" if state.startswith("דורש") else ""
+        body = f'<span class="cal-f {fc}">{e(it["format"])}</span><span class="cal-s {sc}">{e(state)}</span>' + (f' <span class="cal-s">· {e(it["series"])}</span>' if it.get("series") else "")
+        body += f'<h4>{e(it["title"])}</h4>'
+        if it.get("outline"): body += "<p>" + e(" · ".join(it["outline"])) + "</p>"
+        extra = " · ".join(x for x in (it.get("who"), it.get("note"), it.get("linkedin")) if x)
+        if extra: body += f"<p>{e(extra)}</p>"
+        if it.get("images"): body += '<div class="cal-th">' + "".join(f'<img src="{IMAGE_BASE}/{e(i)}.jpg" alt="" loading="lazy">' for i in it["images"]) + "</div>"
+        if it.get("caption"): body += f'<details><summary class="st">הכיתוב</summary><div class="cal-cap">{e(it["caption"])}</div></details>'
+        out.append(f'<div class="cal-d" data-id="{e(it["id"])}" data-w="{w}" data-date="{dm(it["date"])}"><div class="cal-dt"><b>{dm(it["date"])}</b><span>יום {e(it["dow"])}</span></div><div class="cal-b">{body}</div>'
+                   '<div class="cal-a"><div class="bt"><button type="button" class="y">מאשר</button><button type="button" class="n">לתקן</button></div><input type="text" placeholder="הערה" aria-label="הערה"></div></div>')
+    out.append('<div class="cal-bar"><button type="button" class="main" id="calcopy">העתק את ההחלטות</button><span id="calcount"></span><button type="button" id="calclear">ניקוי</button></div><div class="cal-zoom" id="calzoom"><img alt=""></div>')
+    return "".join(out)
+
+
 def card(post):
     st = post.get("status", "pending")
     return f"""<article class="sh-card s-{html.escape(st)}">
@@ -305,7 +391,10 @@ def main():
         upcoming = sorted([p for p in mine if p not in past], key=lambda p: p["publish_date"])
         plan_file = ROOT / "content" / f"plan-{key}.html"
         plan = plan_file.read_text(encoding="utf-8") if plan_file.exists() else '<p class="sh-empty">תוכנית השיווק עוד לא נכנסה לכאן.</p>'
-        (DOCS / f"{key}.html").write_text(PAGE % {"css": CSS, "gate": GATE_JS, "title": meta["title"], "sub": meta["sub"], "site": meta["site"],
+        cal = calendar_html(key, posts)
+        caltab = '<button role="tab" aria-selected="false" aria-controls="cal">לוח 3 חודשים</button>' if cal else ""
+        calpanel = f'<section class="sh-panel" id="cal" role="tabpanel" hidden>{cal}</section><style>{CAL_CSS}</style><script>{CAL_JS}</script>' if cal else ""
+        (DOCS / f"{key}.html").write_text(PAGE % {"css": CSS, "gate": GATE_JS, "caltab": caltab, "calpanel": calpanel, "title": meta["title"], "sub": meta["sub"], "site": meta["site"],
                                                   "plan": plan, "upcoming": grid(upcoming), "past": grid(past), "ads": grid(ads)}, encoding="utf-8")
         print(f"docs/{key}.html  upcoming={len(upcoming)} past={len(past)} plan={'yes' if plan_file.exists() else 'placeholder'}")
     print("docs/index.html, docs/consultants.html")

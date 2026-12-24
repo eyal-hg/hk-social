@@ -151,6 +151,8 @@
   .l-studio-secret .main.nomock .ss-lap, .l-studio-secret .main.nomock .ss-ph { display: none; }
   .l-studio-secret .main.nomock .ss-sub { right: 64px; left: 64px; width: auto; top: 110px; text-align: center; font-size: 64px; line-height: 1.15; }
   .l-studio-secret .main.nomock .ss-plus { right: 64px; left: 64px; width: auto; top: 320px; text-align: center; font-size: 36px; }
+  .pg { position: absolute; left: 80px; bottom: 170px; z-index: 5; font-family: 'Rubik', sans-serif; font-weight: 700; font-size: 28px; letter-spacing: .04em; opacity: .8; direction: rtl; }
+  .pg b { color: var(--salmon); margin-inline-start: 14px; }
 </style>
 </head>
 <body>
@@ -177,6 +179,7 @@
   const svc = document.getElementById('svc');
   const logos = { hkmoney: 'assets/hkmoney-logo.png', hkpro: 'assets/hkpro-logo.png', studio: 'assets/studio-logo.png' };
   if (logos[P.logo]) svc.src = logos[P.logo]; else svc.remove();
+  if (P.page_no) { const pg = document.createElement('div'); pg.className = 'pg'; pg.innerHTML = '<span dir="ltr">' + P.page_no + '</span>' + (P.swipe ? '<b>החליקו ←</b>' : ''); document.body.appendChild(pg); }
   const main = document.getElementById('main'); if (P.nomock) main.classList.add('nomock');
   const h = P.title ? `<h1 class="title">${P.title}</h1>` : '';
   if (layout === 'chat') {
