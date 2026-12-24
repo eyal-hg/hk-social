@@ -310,7 +310,8 @@
 </div>
 </div></section>
 <section class="sh-panel" id="posts" role="tabpanel" hidden>
-  <h2 class="sh-h">הפוסטים הבאים</h2><div class="sh-grid"><article class="sh-card s-ad">
+  <h2 class="sh-h">הפוסטים הבאים</h2><p class="sh-empty">אין עדיין.</p>
+  <h2 class="sh-h">הפוסטים שהיו</h2><div class="sh-grid"><article class="sh-card s-ad">
   <img src="https://raw.githubusercontent.com/eyal-hg/hk-social/main/out/2026-W44-PL1.jpg" alt="" loading="lazy">
   <div class="m"><div class="r"><span>2026-10-25</span><span class="st">ad</span></div>
   <div class="st">מודעה · custom</div>
@@ -340,8 +341,7 @@
   <div class="st">מודעה · custom</div>
   <p class="cap">שואלים בוואטסאפ, ומקבלים תשובה מהמספרים של העסק.
 יש מספיק למשכורות? מתי הלקוח משלם? אפשר למשוך לעצמך החודש? KAI עונה מיד, ומנהל תזרים אישי, בן אדם, דואג להמשך.
-שיחת היכרות, בלי התחייבות. השאר פרטים ונחזור אליך.</p></div></article></div>
-  <h2 class="sh-h">הפוסטים שהיו</h2><div class="sh-grid"><article class="sh-card s-pending">
+שיחת היכרות, בלי התחייבות. השאר פרטים ונחזור אליך.</p></div></article><article class="sh-card s-pending">
   <img src="https://raw.githubusercontent.com/eyal-hg/hk-social/main/out/2026-W41-02.jpg" alt="" loading="lazy">
   <div class="m"><div class="r"><span>2026-10-11</span><span class="st">ממתין לאישור</span></div>
   <div class="st">קדימה ואחורה · versus</div>
@@ -489,11 +489,12 @@ KAI עובד על הנתונים שכבר מחוברים ל-bizibox, ומאחו�
 ב-HK Money שואלים בוואטסאפ ומקבלים תשובה מהמספרים. ומנהל התזרים האישי שלך, בן אדם, בונה איתך את התקציב ושם לב כשמשהו זז.
 שיחת היכרות, בלי התחייבות. השאר פרטים ונחזור אליך.</p></div></article></div>
 </section>
+
 <script>
 (function(){
   var tabs=document.querySelectorAll('[role=tab]');
   function show(id){ tabs.forEach(function(t){ var on=t.getAttribute('aria-controls')===id; t.setAttribute('aria-selected',on); document.getElementById(t.getAttribute('aria-controls')).hidden=!on; }); }
   tabs.forEach(function(t){ t.addEventListener('click',function(){ show(t.getAttribute('aria-controls')); history.replaceState(null,'','#'+t.getAttribute('aria-controls')); }); });
-  if(location.hash==='#posts') show('posts');
+  if(location.hash==='#posts') show('posts'); if(location.hash==='#cal'&&document.getElementById('cal')) show('cal');
 })();
 </script></body></html>
