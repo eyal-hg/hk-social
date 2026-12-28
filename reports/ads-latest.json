@@ -1,10 +1,10 @@
 {
- "generated": "28.12.2026 04:20",
+ "generated": "28.12.2026 09:20",
  "account": {
   "name": "HK",
   "currency": "ILS",
   "account_status": 1,
-  "amount_spent": "10066259",
+  "amount_spent": "10066261",
   "id": "act_1886192278456348"
  },
  "campaigns": [
@@ -365,36 +365,36 @@
     }
    ],
    "last7": {
-    "spend": 222.96,
-    "impressions": 1886,
+    "spend": 222.98,
+    "impressions": 1887,
     "reach": 1054,
     "clicks": 33,
-    "ctr": 1.749735,
-    "cpc": 6.756364,
+    "ctr": 1.748808,
+    "cpc": 6.75697,
     "leads": 1.0,
-    "cost_per_lead": 222.96,
+    "cost_per_lead": 222.98,
     "landing_page_views": 0.0
    },
    "last30": {
-    "spend": 2986.07,
-    "impressions": 16662,
+    "spend": 2986.09,
+    "impressions": 16663,
     "reach": 6843,
     "clicks": 319,
-    "ctr": 1.914536,
-    "cpc": 9.360721,
+    "ctr": 1.914421,
+    "cpc": 9.360784,
     "leads": 18.0,
-    "cost_per_lead": 165.892778,
+    "cost_per_lead": 165.893889,
     "landing_page_views": 1.0
    },
    "lifetime": {
-    "spend": 26603.97,
-    "impressions": 178964,
+    "spend": 26612.4,
+    "impressions": 179055,
     "reach": 35945,
     "clicks": 3618,
-    "ctr": 2.021636,
-    "cpc": 7.353226,
+    "ctr": 2.020608,
+    "cpc": 7.355556,
     "leads": 265.0,
-    "cost_per_lead": 100.39234,
+    "cost_per_lead": 100.424151,
     "landing_page_views": 5.0
    },
    "ads_last7": [
@@ -402,14 +402,14 @@
      "id": "120253269374930740",
      "adset": "סדרת מודעות לידים חדשה",
      "name": "סדרה 03:07 · משכורות · 16s",
-     "spend": 222.96,
-     "impressions": 1886,
+     "spend": 222.98,
+     "impressions": 1887,
      "reach": 1054,
      "clicks": 33,
-     "ctr": 1.749735,
-     "cpc": 6.756364,
+     "ctr": 1.748808,
+     "cpc": 6.75697,
      "leads": 1.0,
-     "cost_per_lead": 222.96,
+     "cost_per_lead": 222.98,
      "landing_page_views": 0.0
     }
    ],
@@ -703,14 +703,14 @@
     {
      "adset": "סדרת מודעות לידים חדשה",
      "name": "סדרה 03:07 · משכורות · 16s",
-     "spend": 228.84,
-     "impressions": 1922,
-     "reach": 1088,
+     "spend": 237.27,
+     "impressions": 2013,
+     "reach": 1129,
      "clicks": 33,
-     "ctr": 1.716962,
-     "cpc": 6.934545,
+     "ctr": 1.639344,
+     "cpc": 7.19,
      "leads": 1.0,
-     "cost_per_lead": 228.84,
+     "cost_per_lead": 237.27,
      "landing_page_views": 0.0
     }
    ]
@@ -1676,14 +1676,14 @@
     "landing_page_views": 0.0
    },
    "lifetime": {
-    "spend": 30564.34,
-    "impressions": 271162,
+    "spend": 30591.88,
+    "impressions": 271204,
     "reach": 52516,
     "clicks": 5305,
-    "ctr": 1.956395,
-    "cpc": 5.761421,
+    "ctr": 1.956092,
+    "cpc": 5.766613,
     "leads": 501.0,
-    "cost_per_lead": 61.006667,
+    "cost_per_lead": 61.061637,
     "landing_page_views": 3.0
    },
    "ads_last7": [
@@ -2148,14 +2148,14 @@
     {
      "adset": "‏‏‏קהל פתוח || 25+ || מיקומים אוטומטים || סרטונים 1-10",
      "name": "וידיאו 1 || 3 טקסטים",
-     "spend": 22957.33,
-     "impressions": 182880,
+     "spend": 22984.87,
+     "impressions": 182922,
      "reach": 45775,
      "clicks": 2860,
-     "ctr": 1.563867,
-     "cpc": 8.027038,
+     "ctr": 1.563508,
+     "cpc": 8.036668,
      "leads": 377.0,
-     "cost_per_lead": 60.894775,
+     "cost_per_lead": 60.967825,
      "landing_page_views": 3.0
     },
     {
@@ -3832,9 +3832,9 @@
  },
  "today": {
   "120216039932250740": {
-   "spend": 11.89,
-   "impressions": 49,
-   "reach": 46,
+   "spend": 39.43,
+   "impressions": 91,
+   "reach": 85,
    "clicks": 0,
    "ctr": 0.0,
    "cpc": 0.0,
@@ -3843,9 +3843,9 @@
    "landing_page_views": 0.0
   },
   "120245939439290740": {
-   "spend": 5.88,
-   "impressions": 36,
-   "reach": 36,
+   "spend": 14.29,
+   "impressions": 126,
+   "reach": 117,
    "clicks": 0,
    "ctr": 0.0,
    "cpc": 0.0,
@@ -3889,7 +3889,7 @@
    "name": "HK Pixel",
    "last_fired_time": "2026-12-27T22:13:32+0200",
    "events_3d": {
-    "PageView": 29,
+    "PageView": 30,
     "Lead": 1
    }
   }
@@ -3909,26 +3909,26 @@
     "landing_page_views": 0.0
    },
    "120245939439290740": {
-    "spend": 63.0,
-    "impressions": 641,
+    "spend": 63.02,
+    "impressions": 642,
     "reach": 520,
     "clicks": 11,
-    "ctr": 1.716069,
-    "cpc": 5.727273,
+    "ctr": 1.713396,
+    "cpc": 5.729091,
     "leads": 0.0,
     "cost_per_lead": null,
     "landing_page_views": 0.0
    }
   },
   "total": {
-   "spend": 197.39,
-   "impressions": 1239,
+   "spend": 197.41,
+   "impressions": 1240,
    "reach": 1027,
    "clicks": 26,
-   "ctr": 2.0984665052461664,
-   "cpc": 7.591923076923076,
+   "ctr": 2.0967741935483875,
+   "cpc": 7.592692307692308,
    "leads": 1.0,
-   "cost_per_lead": 197.39,
+   "cost_per_lead": 197.41,
    "landing_page_views": 0.0
   }
  }
