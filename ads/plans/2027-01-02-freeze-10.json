@@ -11,5 +11,32 @@
     {
       "type": "check"
     }
+  ],
+  "applied": [
+    {
+      "index": 0,
+      "type": "set_adset_budget",
+      "ok": true,
+      "at": "2027-01-02T12:14+02:00",
+      "result": {
+        "campaign_id": "120216039932250740",
+        "level": "campaign",
+        "daily_budget_ils": 10
+      }
+    },
+    {
+      "index": 1,
+      "type": "check",
+      "ok": true,
+      "at": "2027-01-02T12:14+02:00",
+      "result": {
+        "lines": [
+          "CHECK campaign HK Studio · יועצים · טופס לידים | budget 0 | today spend 0 impr 0 clicks 0 leads 0",
+          "CHECK campaign HK Studio · יועצים · כניסות לדף | budget 0 | today spend 0 impr 0 clicks 0 leads 0",
+          "CHECK campaign קמפיין לידים אייל | budget 0 | today spend 0 impr 0 clicks 0 leads 0",
+          "CHECK campaign ‏קמפיין כספים AI טופס לידים || HK Money‏ | budget 0 | today spend 0 impr 0 clicks 0 leads 0"
+        ]
+      }
+    }
   ]
 }
