@@ -1,5 +1,5 @@
 {
- "generated": "02.01.2027 11:33",
+ "generated": "02.01.2027 13:14",
  "account": {
   "name": "HK",
   "currency": "ILS",
@@ -1592,11 +1592,11 @@
    "name": "‏טופס לידים || ניהול תזרים ||",
    "status": "ACTIVE",
    "objective": "OUTCOME_LEADS",
-   "daily_budget": "10000",
+   "daily_budget": "1000",
    "lifetime_budget": null,
    "start_time": "2025-01-13T15:22:16+0200",
    "stop_time": null,
-   "updated_time": "2026-11-18T18:38:56+0200",
+   "updated_time": "2027-01-02T12:14:45+0200",
    "adsets": [
     {
      "campaign_id": "120216039932250740",
@@ -1676,14 +1676,14 @@
     "landing_page_views": 0.0
    },
    "lifetime": {
-    "spend": 31090.1,
-    "impressions": 273164,
+    "spend": 31093.93,
+    "impressions": 273179,
     "reach": 52800,
-    "clicks": 5347,
-    "ctr": 1.957432,
-    "cpc": 5.814494,
+    "clicks": 5348,
+    "ctr": 1.957691,
+    "cpc": 5.814123,
     "leads": 503.0,
-    "cost_per_lead": 61.809344,
+    "cost_per_lead": 61.816958,
     "landing_page_views": 3.0
    },
    "ads_last7": [
@@ -2148,14 +2148,14 @@
     {
      "adset": "‏‏‏קהל פתוח || 25+ || מיקומים אוטומטים || סרטונים 1-10",
      "name": "וידיאו 1 || 3 טקסטים",
-     "spend": 23483.09,
-     "impressions": 184882,
+     "spend": 23486.92,
+     "impressions": 184897,
      "reach": 46013,
-     "clicks": 2902,
-     "ctr": 1.56965,
-     "cpc": 8.092037,
+     "clicks": 2903,
+     "ctr": 1.570063,
+     "cpc": 8.090568,
      "leads": 379.0,
-     "cost_per_lead": 61.96066,
+     "cost_per_lead": 61.970765,
      "landing_page_views": 3.0
     },
     {
@@ -3832,12 +3832,12 @@
  },
  "today": {
   "120216039932250740": {
-   "spend": 34.84,
-   "impressions": 138,
-   "reach": 125,
-   "clicks": 2,
-   "ctr": 1.449275,
-   "cpc": 17.42,
+   "spend": 38.67,
+   "impressions": 153,
+   "reach": 138,
+   "clicks": 3,
+   "ctr": 1.960784,
+   "cpc": 12.89,
    "leads": 0.0,
    "cost_per_lead": null,
    "landing_page_views": 0.0
@@ -3871,7 +3871,7 @@
    "name": "HK Pixel",
    "last_fired_time": "2027-01-01T20:08:54+0200",
    "events_3d": {
-    "PageView": 30
+    "PageView": 37
    }
   }
  ],
